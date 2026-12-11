@@ -1,0 +1,1529 @@
+{
+ "event": "BSides London 2026",
+ "timezone": "Europe/London",
+ "floors": [
+  {
+   "id": "ground",
+   "name": "Ground Floor",
+   "about": "Registration, information desk, coffee, sponsor hall and lunch.",
+   "plan": "data/floor-ground.webp",
+   "rooms": [
+    {
+     "room": "Lock Picking Village",
+     "sign": "Bristol Lock Sport"
+    }
+   ]
+  },
+  {
+   "id": "mezzanine",
+   "name": "Mezzanine Floor",
+   "about": "Villages, including Bio-Hacking, OWASP and Ukrainian Support, which have no schedule entry.",
+   "plan": "data/floor-mezzanine.webp",
+   "rooms": [
+    {
+     "room": "Car Hacking Village",
+     "sign": ""
+    },
+    {
+     "room": "InfoSec Battlebots",
+     "sign": "InfoSec Battle Bots"
+    },
+    {
+     "room": "Malware Village",
+     "sign": ""
+    },
+    {
+     "room": "OT Village",
+     "sign": ""
+    },
+    {
+     "room": "Quantum Village",
+     "sign": ""
+    },
+    {
+     "room": "RF Village",
+     "sign": ""
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "name": "First Floor",
+   "about": "Main and Rookie talk tracks, registration, workshop registration, cloakroom, bar and smoking area.",
+   "plan": "data/floor-first.webp",
+   "rooms": [
+    {
+     "room": "FVT Track",
+     "sign": "FVT"
+    },
+    {
+     "room": "Clappy Monkey Track",
+     "sign": "Clappy Monkey"
+    },
+    {
+     "room": "Track 3",
+     "sign": "Track Three"
+    },
+    {
+     "room": "Rookie Track 1",
+     "sign": "Rookie Track One"
+    },
+    {
+     "room": "Rookie Track 2",
+     "sign": "Rookie Track Two"
+    }
+   ]
+  },
+  {
+   "id": "second",
+   "name": "Second Floor",
+   "about": "Workshops. The rooms also carry their hotel names.",
+   "plan": "data/floor-second.webp",
+   "rooms": [
+    {
+     "room": "Workshop Room 1",
+     "sign": "Workshop 1 · St Julien"
+    },
+    {
+     "room": "Workshop Room 2",
+     "sign": "Workshop 2 · Mouton Cadet"
+    },
+    {
+     "room": "Workshop Room 3",
+     "sign": "Workshop 3 · Fronsac"
+    },
+    {
+     "room": "Workshop Room 4",
+     "sign": "Workshop 4 · Lalande"
+    },
+    {
+     "room": "Workshop Room 5",
+     "sign": "Workshop 5 · Talbot"
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": "CMJ3FH",
+   "kind": "all-day",
+   "title": "Car Hacking Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "Car Hacking Village",
+   "tracks": [
+    "Car Hacking Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/CMJ3FH/"
+  },
+  {
+   "id": "83QTQY",
+   "kind": "all-day",
+   "title": "InfoSec BattleBots",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "InfoSec Battlebots",
+   "tracks": [
+    "InfoSec BattleBots"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/83QTQY/"
+  },
+  {
+   "id": "VEFAXH",
+   "kind": "all-day",
+   "title": "Lock Picking Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "Lock Picking Village",
+   "tracks": [
+    "Lock Picking Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VEFAXH/"
+  },
+  {
+   "id": "3PDMHN",
+   "kind": "all-day",
+   "title": "Malware Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "Malware Village",
+   "tracks": [
+    "Malware Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/3PDMHN/"
+  },
+  {
+   "id": "8DDXBP",
+   "kind": "all-day",
+   "title": "OT Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "OT Village",
+   "tracks": [
+    "OT Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/8DDXBP/"
+  },
+  {
+   "id": "7RZMEX",
+   "kind": "all-day",
+   "title": "Quantum Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "Quantum Village",
+   "tracks": [
+    "Quantum Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/7RZMEX/"
+  },
+  {
+   "id": "KPEA3B",
+   "kind": "all-day",
+   "title": "RF Village",
+   "start": "2026-12-12T09:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "RF Village",
+   "tracks": [
+    "RF Village"
+   ],
+   "speakers": [],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/KPEA3B/"
+  },
+  {
+   "id": "JK79KV",
+   "kind": "talk",
+   "title": "Opening Talk",
+   "start": "2026-12-12T09:30:00+00:00",
+   "end": "2026-12-12T09:50:00+00:00",
+   "room": "FVT Track",
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "BSides London Crew",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/MHGTZK/"
+    }
+   ],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/JK79KV/"
+  },
+  {
+   "id": "RNCNM7",
+   "kind": "talk",
+   "title": "Beyond the School Gates: How Social Engineering and BYOD are Reshaping Cyber Risk in Education",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T10:45:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Rebecca Taylor",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/BCTBZ8/"
+    },
+    {
+     "name": "Cathie Jayakumar-Hazra",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/AMZXEW/"
+    }
+   ],
+   "description": "<p>The education sector has become one of the most targeted industries for cybercrime. While much attention is given to ransomware and data breaches, the convergence of BYOD environments and increasingly sophisticated social engineering campaigns presents a less visible but equally significant challenge.<br>This session explores how attackers exploit personal devices, stolen credentials, and human trust to infiltrate educational institutions. From phishing campaigns targeting staff and students to attacks leveraging social media and personal information, we'll examine how cybercriminals turn everyday behaviours into attack opportunities.</p>",
+   "details": "<p>The education sector has become one of the most targeted industries for cybercrime, facing a growing range of threats that extend far beyond ransomware and data breaches. As schools, colleges, and universities increasingly rely on Bring Your Own Device environments to support flexible learning, cybercriminals are finding new ways to exploit personal devices, stolen credentials, and the trust that exists within educational communities.<br>This session explores how social engineering and BYOD practices intersect to create opportunities for attackers. From phishing campaigns targeting staff and students to the abuse of social media, personal information, and compromised accounts, we'll examine how everyday behaviours can become pathways into educational institutions.<br>Drawing on real-world threat intelligence and recent attack trends, the presentation will provide insight into how cybercriminals identify and target vulnerable individuals, why the education sector remains an attractive target, and how these tactics continue to evolve<br>Attendees will leave with a better understanding of the risks posed by human-centred attacks and practical steps they can take to strengthen cyber resilience. Whether you're an educator, IT professional, security practitioner, or organisational leader, this session will equip you with actionable strategies to help reduce risk and build a stronger security culture across your institution</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/RNCNM7/"
+  },
+  {
+   "id": "ZMQBLV",
+   "kind": "talk",
+   "title": "Automation fatigue as an attack surface",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T10:45:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Jack D. Saunders",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/HUW7AX/"
+    }
+   ],
+   "description": "<p>Agentic AI removes review checkpoints by default. When an agent chains together steps that used to pass between people, the checks go with them, and the fallback is often that a human will approve the result.</p><p>This talk is about deciding which of those checkpoints should survive, and designing the ones that do so a person can actually perform them rather than rubber stamp them.</p><p>I will cover why an approval step is weaker than it looks when the system is confident almost every time, how attackers have started deliberately engineering approval fatigue, and how to tell a load bearing check from a ceremonial one. I'll include case studies from my own work, talking about times we got it right and times we got it wrong.</p><p>You should leave able to work out which of your own checks should stay and which can be safely automated.</p>",
+   "details": "<p>Most workflows have a point where somebody stops and looks at something before it moves on. Someone reviews the pull request, checks the invoice, reads the report before it goes out. Those points catch a lot of mistakes, and a fair few attacks, and they tend to disappear when an agent takes over the handover between people.</p><p>The usual answer is to have someone approve the output at the end. That is weaker than it sounds, because when a system is confident and usually right, the person approving gradually stops evaluating and starts skimming. It is also being attacked on purpose now. In March 2026 an open threat detection ruleset added an entry for approval fatigue exploitation, covering attackers who flood a reviewer with requests, use minimising language so a dangerous action reads as routine, or bury a risky operation among harmless ones.</p><p>So the talk is about how to tell a load bearing check from a ceremonial one, how to design an approval someone can genuinely perform, and where an agent should be left to run end to end. I will use examples from my own work in regulated industries, including the times we got it wrong.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/ZMQBLV/"
+  },
+  {
+   "id": "SDVLJZ",
+   "kind": "rookie",
+   "title": "Green Dashboards & Bigger Losses: Five Questions to Ask Before You Trust Your Security Metrics",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T10:15:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Fike Rufai",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/HTSLSW/"
+    }
+   ],
+   "description": "<p>In 2025, Nigeria’s digital payment fraud losses fell 51%, and headlines declared victory. But 2024 included a single ₦31.1bn incident; remove it, and losses rose 22%. Meanwhile, fraud reporting fell by a third in the final quarter, with some institutions reporting nothing.</p><p>The same paradoxes appear in UK figures and security metrics. Organisations routinely measure security posture, but these metrics in isolation don’t always reflect risk exposure and rarely receive the rigour applied to other business metrics. Jack Jones argues, “you can’t reliably measure what you haven’t clearly defined” (Jones, 2017). Yet security teams build strategies and budgets around these metrics - potentially driving inefficient strategies, overlooked control gaps and misallocated budgets.</p><p>Using five years of experience building security metrics, I’ll rework these figures live, alongside examples from my own work, to demonstrate five questions to ask before any security metric reaches a dashboard or board.</p>",
+   "details": "<p>I'll rework published Nigerian fraud figures and UK fraud and breach data to show how a trusted number can mislead strategy, an outlier that flips a trend, a figure that improves because reporting got worse, and a coverage metric that looks healthy because of what it leaves out. Five questions I'll cover:</p><ol><li>What are we comparing? How a different baseline tells a different story and lead to   </li></ol><p>opposing strategies.</p><ol><li>Are there outliers involved – and what can we learn? </li></ol><p>Using Nigerian and UK figures, I'll show how one event can flip a trend, and why outliers often hold the most actionable insights.</p><ol><li>Can changes in detection methods or reporting explain the change? </li></ol><p>How falling reporting in Nigeria and new recording rules in the UK can move a metric without any change in risk exposure.</p><ol><li>What's the denominator, and what's missing from it? </li></ol><p>From my own work, I'll show how changes to an EDR tool configuration entity identification can grow or shrink the population being measured.<br>5.How close is this number to real harm? Why it matters whether a metric measures a control, an activity or an outcome, and how each relates to the harm you care about.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/SDVLJZ/"
+  },
+  {
+   "id": "XZKJJN",
+   "kind": "rookie",
+   "title": "Learn. Adapt. Enable.",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T10:15:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Yasin Ozturk",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3MQKDX/"
+    }
+   ],
+   "description": "<p>Security is not just about protecting the organisation. It also needs to enable innovation. In 2026, with AI evolving rapidly, budgets are tight while business and security demands continue to grow. Security professionals therefore need smarter, more efficient ways to protect the organisation while enabling innovation and growth.</p><p>But enabling innovation is not only about adopting new tools or technologies. It also requires security professionals to keep learning, adapting, and finding new ways to create value as the industry changes.</p><p>That is something I have experienced personally. My journey started outside cybersecurity, in marketing. When I moved into cybersecurity, I had to constantly ask myself what I needed to learn, how I could adapt, where I could add value, and whether I was making the right decisions. In this talk, I’ll share the challenges I faced, the mistakes I made, and the lessons I learned along the way.</p>",
+   "details": "<p>This talk is built around four questions I kept asking myself as I moved from marketing into cybersecurity: What do I actually need to learn? Do the skills from my previous career still matter? Where can I add real value? And how do I keep developing when technology and business needs are changing so quickly?</p><p>I’ll use my own journey to explore those questions, including times when I tried to learn too much at once, underestimated the value of communication and business understanding, and had to rethink what being good at security actually means.</p><p>One of the biggest lessons for me was that security cannot focus only on stopping things. As organisations adopt AI, cloud and other new technologies, security professionals need to understand the business, communicate risk clearly and enable innovation safely rather than becoming a blocker.</p><p>This is not a perfect career roadmap. It is a practical reflection on the mistakes, decisions and lessons that helped me adapt, create more value, and better understand the role security can play in enabling innovation.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/XZKJJN/"
+  },
+  {
+   "id": "UV3F3Q",
+   "kind": "talk",
+   "title": "Hacking with one eye shut or how to survive post-LLM security research.",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T10:45:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Timur Yunusov",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/YGKTJ3/"
+    }
+   ],
+   "description": "<p>This is a deep look at the post-LLM security research world. How to hack modern payment encryption and obfuscation standards: Zimperium suite, PlayIntegrity and DexProtector, how to capture \"PIN on glass\", and every other piece of modern payment methods unencrypted? Is it possible for a researcher to take a break while an agent hacks banking verification by hacking a deepfake detection mechanism? The presentation answers all these questions, including how to continue carrying out security research in a new dystopian world suddenly full of unexpected competition.</p>",
+   "details": "<ol><li>History of payment evolution and security research</li><li>What and how we decided to hack first </li></ol><p>This section is about bypassing modern state-of-the-art RASP/whitebox cryptography SDK in PCI/EMV compliant Android Soft POS apps:<br>Zimperium zDefend SDK 5<br>Licelus DexProtector v<br>Play Integrity (ex safety net)</p><ol><li>Adversarial attacks against deep fake detection mechanism. </li></ol><p>The pipeline of the adversarial attack:</p><ol><li>Encode. </li><li>Perturb the latent vector and decode. </li><li>Request.</li><li>Learn. </li></ol><p>The best metaphor for this attack is a blind person navigating a room: they tap in multiple directions, feel the resistance, and walk toward the opening.</p><p>In the end a query-based black-box adversarial attack was executed, when one ML breaks another ML using an autonomous agent, specifically asking to bypass a deepfake detection mechanism.</p><ol><li>Reflection and lessons. </li></ol><p>For Researchers.<br>For Vendors.<br>For everybody.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/UV3F3Q/"
+  },
+  {
+   "id": "SYDUAB",
+   "kind": "workshop",
+   "title": "Who would be a CISO?",
+   "start": "2026-12-12T10:00:00+00:00",
+   "end": "2026-12-12T12:00:00+00:00",
+   "room": "Workshop Room 1",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Peter Hawes",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/SG8F3G/"
+    }
+   ],
+   "description": "<p>Who Would Be CISO? is a two-hour, in-person, vendor-neutral workshop for BSides London 2026.</p><p>Participants work in small teams as the cyber security leadership team for a fictional organisation, assess evidence across six security capabilities, prioritise limited investment, respond to a developing cyber incident and deliver a short CEO briefing.</p>",
+   "details": "<p>The session is designed for technical practitioners, aspiring security leaders and governance-focused attendees who want practical experience of CISO decision-making without needing previous CISO experience.</p><p>Congratulations. You are the new CISO. Unfortunately, the organisation you have inherited is not quite as secure as everyone thinks it is.<br>The board believes cyber security is under control. EDR has been deployed, MFA is \"mostly\" enabled, staff receive annual awareness training, backups exist and there is an incident response plan somewhere. So what could possibly go wrong?<br>Who Would Be CISO? is an interactive workshop that puts participants in charge of a fictional organisation's cyber security programme.<br>Rather than approaching cyber security one tool or control at a time, participants assess six areas that together determine whether an organisation can genuinely prevent, withstand and recover from a cyber incident:</p><p>What really matters - What does a CISO need to know?</p><p>Security Domains</p><p>●\tEndpoint Detection &amp; Response<br>●\tIdentity &amp; Multi-Factor Authentication<br>●\tSecurity Awareness &amp; Human Risk<br>●\tVulnerability &amp; Exposure Management<br>●\tBusiness Continuity &amp; Resilience<br>●\tIncident Detection, Response &amp; Recovery</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/SYDUAB/"
+  },
+  {
+   "id": "3LGRCN",
+   "kind": "workshop",
+   "title": "Well, That Escalated Quickly: A Crisis Sim Like No Other",
+   "start": "2026-12-12T10:10:00+00:00",
+   "end": "2026-12-12T12:10:00+00:00",
+   "room": "Workshop Room 2",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Jemma Davis",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/8QNWLP/"
+    }
+   ],
+   "description": "<p>Most cyber crisis exercises are very civilised. Someone presents a scenario, everyone discusses what they would do, and eventually somebody says, “Well, it depends.” Not this one! You’ll be dropped into a crisis already in progress, with incomplete information, competing priorities, and other people who may have very different ideas about what to do next.</p><p>Then you’ll have to decide. Your group’s decisions will change what happens next. New information will arrive; things you thought were true might not be, and the consequences of earlier decisions may come back to bite you. And no, you can’t just ask the facilitator what the right answer is, because there isn’t one.</p><p>This is a hands-on crisis simulation about what actually happens when humans have to make difficult security decisions under pressure. Come prepared to make some terrible choices.</p>",
+   "details": "<p>This is not a tabletop exercise, with a 47-page incident response plan to lovingly consult. No facilitator asking, “And what would you do next?” No spending 20 minutes debating an answer before deciding you probably need more information.</p><p>You are already in the crisis. And you're making the decisions. You'll be thrown into a team with people you may never have met before and handed a situation that is rapidly going to shit. Information will arrive. Some of it will be useful. Some of it might be contradictory. Somebody will be very confident about something they're completely wrong about.</p><p>Then the clock starts. Your team has to decide what to do. Not what you might do. Not what best practice says you should do. You have to commit. And your decision changes what happens next.</p><p>But here's where it gets interesting... We're not really interested in whether you “win”. We're interested in what happens to humans when there isn't an obvious right answer. Who takes control? Who changes their mind? Does the loudest person win? Does confidence go up when knowledge goes down? What happens when the decision you were absolutely certain about turns out to have made everything worse?</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/3LGRCN/"
+  },
+  {
+   "id": "PTWHSL",
+   "kind": "workshop",
+   "title": "Attacking and Defending Jenkins",
+   "start": "2026-12-12T10:20:00+00:00",
+   "end": "2026-12-12T12:20:00+00:00",
+   "room": "Workshop Room 3",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Cristian Pop",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/WQBRLJ/"
+    }
+   ],
+   "description": "<p>Jenkins runs your builds, holds your credentials, and executes your code. However, its defaults don't always keep that safe and in my experience as a penetration tester, unsecured Jenkins instances have been a stepping stone in more attack chains than I'd like to admit.</p><p>I will show you how an attacker exploits an unsecured Jenkins instance: snooping through build logs, dumping credentials, and good ol' remote code execution.<br>Then I will walk through the fixes: LDAP-based authentication, least-privilege authorization, and properly securing credentials.</p><p>On top of this, you will leave with a Docker-based lab to reproduce every attack and defense technique yourself.</p>",
+   "details": "<p>Jenkins is one of the most used CI/CD servers but its default settings might make it an easy target for attackers. This session aims at giving you a glimpse into both sides of this issue: understanding both how Jenkins can be attacked and how those attacks can be prevented.</p><p>Prior familiarity with Jenkins administration is not needed. You should be familiar with basic command-line usage and using Docker (running a few containers). Knowing generic cyber-security concepts also helps, but you can pick some of those along the way.</p><p>We'll start by looking at how an attacker approaches an exposed Jenkins instance.<br>Then, we'll take a look at the defender's side by patching up our Jenkins instance in order to prevent the attacks that we just executed.</p><p>The attacks will be demonstrated live and you will be able to follow along with on your own local instance (made using Docker).<br>By the end of the workshop, attendees will understand some of the common ways Jenkins gets compromised and walk away with a few practical defensive steps.</p><p>Pre-reqs: a computer to run docker+bash+a browser (Linux works best!).</p><p>Preload docker images by running:<br>docker pull osixia/openldap:1.5.0<br>docker pull osixia/phpldapadmin:latest<br>docker pull jenkins/jenkins:lts</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/PTWHSL/"
+  },
+  {
+   "id": "EGB3AZ",
+   "kind": "rookie",
+   "title": "AI Inherits Permissions, Not People",
+   "start": "2026-12-12T10:25:00+00:00",
+   "end": "2026-12-12T10:40:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Matthew Casey",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3DWHCD/"
+    }
+   ],
+   "description": "<p>An AI assistant is not onboarded like a new starter. It inherits access: whatever the connecting identity, service account or integration can already reach, the model can now read, summarise and act on. Nobody signs off that permission set, because nobody can see it in one place.</p><p>I work inside multi-site building and housing estates and have been mapping what AI tooling can reach. Dormant supplier accounts that outlived their contracts. Contractor portals wired into the corporate identity plane. CCTV, door entry and building management systems reachable from accounts that were never meant to persist. An assistant inherits all of it on day one.</p><p>This talk shows the read-only technique I use to answer one question before any deployment: what can it see? Purview, the Graph API and standard access reviews, nothing installed, nothing touched in production. Anonymised findings, the queries behind them, and the fixes that matter.</p>",
+   "details": "<p>A 15 minute talk for people who run identity and access in real estates and are being asked to switch on AI tooling.</p><p>It opens with the thesis. An AI assistant inherits the reach of whatever identity, service account or integration it connects through. Nobody signs off that permission set, because nobody can see it in one place.</p><p>The middle section is field findings from multi-site building and housing estates, anonymised. Dormant supplier accounts that outlived their contracts and still hold live permissions with nobody attached to them. Contractor portals wired into the same identity plane as the corporate tenant. CCTV, door entry and building management systems reachable from accounts that were never meant to persist.</p><p>The practical section is the read-only technique I use to answer one question before any deployment: what can it see? Microsoft Purview data mapping, Graph API access queries and standard access reviews, run in an order that needs no agents installed and touches nothing in production.</p><p>It closes with the small set of fixes that removes most of the exposure for the least effort, and a checklist attendees can run against their own tenant on Monday morning. No product, no vendor, no company names.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/EGB3AZ/"
+  },
+  {
+   "id": "WN7DJM",
+   "kind": "rookie",
+   "title": "Cybersecurity, From the Other Side of the Dev/Sec Fence",
+   "start": "2026-12-12T10:25:00+00:00",
+   "end": "2026-12-12T10:40:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Ellen Potter",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/PPUBYK/"
+    }
+   ],
+   "description": "<p>What's it like for a dev to learn cybersecurity? In this short talk, I'll share the highs and lows of being a dev learning \"proper\" cybersecurity. 6 months ago I started doing CTF-style labs and wow has it been a culture shock. Sometimes humbling (extremely humbling) and sometimes just plain weird (Active Directory, apparently a big deal for cyber people, who knew). I'll also wonder a little where devs fit into cybersecurity because, 6 months in, I'm less sure about that than ever.</p>",
+   "details": "<p>Please see abstract</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/WN7DJM/"
+  },
+  {
+   "id": "LXG99U",
+   "kind": "workshop",
+   "title": "Everything you ever wanted to know about the board but were afraid to ask",
+   "start": "2026-12-12T10:30:00+00:00",
+   "end": "2026-12-12T12:30:00+00:00",
+   "room": "Workshop Room 4",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Jessica Figueras",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/X8EVA8/"
+    }
+   ],
+   "description": "<p>This workshop is for cyber leaders who are curious about the board's role in cyber governance; want to work with their board more effectively; or are interested in joining a board themselves one day. It's facilitated by Jessica Figueras, an experienced non-executive director, and will include small group exercises as well as discussion.</p>",
+   "details": "<p>This workshop is for cyber leaders who are curious about the board's role in cyber governance; want to work with their board more effectively; or are interested in joining a board themselves one day.</p><p>We'll be discussing:</p><ul><li>How boards work, and what drives them</li><li>The good, the bad and the ugly: understanding board behaviours</li><li>The new discipline of cyber governance</li><li>Your relationship with the board</li><li>From cyber leader to NED: what you need to know</li></ul><p>Jessica Figueras is CEO and co-founder of CxB; a non-executive director at the University of Westminster; and past Vice Chair of the UK Cyber Security Council.</p><p>CxB (Cyber Governance for Boards) is a non-profit set up by four experienced non-executive directors to help boards raise their game in cyber oversight. As well as our pro bono programme we provide board training, assessment and peer mentoring, and work with UK government to support the development of national cyber resilience policy. Our community comprises board members from well over 500 organisations across a variety of industries, along with cyber leaders and governance professionals who want to work with their boards more effectively.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/LXG99U/"
+  },
+  {
+   "id": "UPF7KV",
+   "kind": "talk",
+   "title": "Why Do Cybersecurity Professionals Dream Of Log Cabins?",
+   "start": "2026-12-12T10:50:00+00:00",
+   "end": "2026-12-12T11:35:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Gareth Davies",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/RV8TLA/"
+    }
+   ],
+   "description": "<p>If you’ve spent your evenings dreaming about a secluded hideaway in the woods, you are not alone! This session explores why our industry is uniquely obsessed with the log cabin, the underlying psychology and neuroscience driving these desires, and how chronic stress triggers our brain's survival loops. You will walk away with practical, science-backed techniques to address these cravings for silence and hands-on living, without the need for a moving truck and a flannel shirt.</p>",
+   "details": "<p>This session dives into the unique desire of a significant number of people within cybersecurity (as well as the wider tech industry) to live in a log cabin in the woods. This talk focuses on the science behind this desire, the underlying psychological impact from the common day-to-day work we encounter, and practical techniques we can introduce at a neurological level to create our own ‘metaphorical log cabin.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/UPF7KV/"
+  },
+  {
+   "id": "NHGVA8",
+   "kind": "talk",
+   "title": "Spoofing, stomping and syscalling - Adventures from building my first shellcode loader",
+   "start": "2026-12-12T10:50:00+00:00",
+   "end": "2026-12-12T11:35:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Julia Wilk",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/WLKY7E/"
+    }
+   ],
+   "description": "<p>You have malware, but how do you execute it without the operating system taking notice? You've tried mainstream loaders, but they're too heavily signatured? One solution is to build your own loader from scratch. This talk will recount the steps I took while building my first shellcode loader that evaded commercial EDRs, including a deep dive into techniques such as: module stomping, indirect syscalls, call stack spoofing, threadless execution, sleep masking, assembly gadgets, and more.</p>",
+   "details": "<p>This talk will walk through all the stages a loader takes to load malware into memory and execute it without triggering EDR alerts. This includes:</p><ul><li>Choosing the payload, such as command-and-control shellcode. Open-source C2 frameworks vs commercial frameworks vs custom C2 solutions.</li><li>Getting the payload: downloading it from the internet vs from a local file.</li><li>Obfuscating and encrypting payload. Considering encryption methods and entropy.</li><li>Methods of placing the payload into memory. Local vs remote process injection.</li><li>Avoiding detection as EDR scrutinises a new process. Considering techniques such as delayed decryption.</li><li>Solving the problem of unbacked memory on disk. Considering techniques such as module stomping.</li><li>Solving the problem of creating new threads to execute the payload. Considering techniques such as threadless execution and fiber execution.</li><li>The problem of using heavily scrutinised user-mode functions such as allocating memory and changing memory permissions. Direct vs indirect syscalls.</li><li>Considering the call stack and methods of call stack spoofing. </li><li>Dipping into assembly and finding gadgets in legitimate modules to use for our own purposes.</li><li>Confusing SOC analysts if our activity gets detected.</li></ul>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/NHGVA8/"
+  },
+  {
+   "id": "X99MF3",
+   "kind": "rookie",
+   "title": "Can Your Wi-Fi See You? Camera-Free Presence and Location Tracking",
+   "start": "2026-12-12T10:50:00+00:00",
+   "end": "2026-12-12T11:05:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Damir",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/W9TTDN/"
+    }
+   ],
+   "description": "<p>Wi-Fi is designed to move data through a room. The same radio waves can also reveal activity inside it. Human tissue has a high water content and interacts with 2.4 GHz radio waves by absorbing, reflecting and scattering them. When someone enters or moves through the space, these disturbances change the measured signal strength.<br>My talk presents a camera-free indoor sensing prototype built with six ESP32-WROOM-32 nodes and Radio Tomographic Imaging. The system compares live RSSI measurements with an empty-room baseline to detect occupancy and estimate a person’s position across a 4 × 4 grid. A ML Random Forest extension supports occupancy and cell prediction.<br>The prototype provides a practical case study of Wi-Fi as a passive sensing layer. I will examine where the approach works and where it fails, then consider what it could mean for physical security and privacy.</p>",
+   "details": "<p>The research started with a privacy problem. Environments such as care homes may benefit from continuous monitoring, but cameras can be inappropriate in bedrooms and other private spaces. I explored whether changes in the wireless environment could offer an alternative.<br>I will follow the project from its initial research question through to the working prototype. This includes the design of the experiment and the collection and processing of wireless measurements. I will also explain how I built the RTI reconstruction pipeline, then introduced machine learning to improve presence and location prediction.<br>The talk covers the parts that did not work initially. Baseline drift, environmental variation, unstable localisation and false detections all required repeated testing and redesign.<br>The project also raised a wider security question: how much information about people and physical spaces can be inferred from the wireless signals already surrounding us?</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/X99MF3/"
+  },
+  {
+   "id": "GLCU7W",
+   "kind": "rookie",
+   "title": "Down the rabbit hole of IoT vulnerability disclosures",
+   "start": "2026-12-12T10:50:00+00:00",
+   "end": "2026-12-12T11:05:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Fred Cobb",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/FLTJVA/"
+    }
+   ],
+   "description": "<p>Reporting vulnerabilities to IoT manufacturers continues to be difficult, but how difficult? Copper Horse has been researching the adoption of Vulnerability Disclosure Policies (VDPs) in the consumer IoT space for the over nine years, seeing the trends around individual features of VDPs, regional adoption rates and the retailer compliance. Given that VDPs are one of the few security manufacturer measures that the general public can inspect, they are an indicator of how seriously a manufacturer takes security.</p><p>Fred Cobb will take the audience through the good, the bad and the ugly of reporting IoT vulnerabilities as a security researcher, showing where the industry has got to and what still needs to be done, just as the EU Cyber Resilience Act (CRA) begins to come into effect.</p>",
+   "details": "<p>The annual ‘State of Vulnerability Disclosure Policy (VDP) Usage in Global Consumer IoT’ report is the only piece of work that has tracked hundreds of manufacturers’ stance towards security researchers for nearly ten years. The number of manufacturers has grown from just over 300 in 2018 to nearly 700 in 2026. This gives a unique insight into the true nature of IoT security adoption, enabling the tracking of trends relating to vulnerability disclosure policies including region, changes in policies, and trends seen in implementation whether it be usage of security.txt or whether PGP keys are something companies publish anymore for security researchers. Other measures such as the use of third-party proxy companies for disclosure are also tracked and all the information is published as open data for anyone to use under a CC BY 4.0 license.</p><p>This talk is primarily aimed at security researchers in the hacking community and anyone who interacts with vulnerability disclosure policies, ultimately showing attendees that the situation is broadly getting better for researchers, but for a very large long-tail of IoT, it is still really poor.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/GLCU7W/"
+  },
+  {
+   "id": "BY7TCG",
+   "kind": "talk",
+   "title": "GRIEFED: Unmasking the Group Behind Myth Stealer",
+   "start": "2026-12-12T10:50:00+00:00",
+   "end": "2026-12-12T11:35:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "resetti",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/FP8LHT/"
+    }
+   ],
+   "description": "<p>How Turkish teens turned Discord theft into BMWs, gold, and ₺12+ million lira.<br>-<br>Someone handed me a Minecraft mods folder after they were infected with malware. One JAR wasn't a mod, it was a 19MB Discord RAT hiding in plain sight. Taking it apart led me from a single AES key to the people who built it: a Turkish crew, most of them still in high school, running infostealer-as-a-service like an organised-crime outfit. Real names, license plates, BMWs bought with stolen crypto, ChatGPT writing their malware, and much more. This is the whole story: the code, the kids, the money, and the damage they did.</p>",
+   "details": "<p>I'll walk the whole investigation end to end. First the graph, which shows the scale of this operation, and i expect it will be surprising considering the operation is ran by teens. Then I'll move onto reverse engineering: a JAR with the entire payload crammed into one 259KB class, a Chrome App-Bound-Encryption bypass, live Discord token theft via Electron injection, Exodus wallet hijacking, and the AES scheme (IV derived from the key) that let me decrypt its config and pull the live C2. Hunting and decrypting further, I found a private Telegram channel with all of the key operators of the malware...</p><p>Then I'll talk about those operators, who have zero OpSec: they post selfies, plates, and earnings in their own private Telegram. I'll show how I put real names, cities, and faces to handles, and traced $225,000+ of illicit proceeds on-chain, along with showing how even the parents can be complicit in Cyber Crime.</p><p>Then the cost: what they did with their victims, and a Cyber Police visit that they shrugged off as a no-biggie</p><p>You'll leave with new RE &amp; OSINT methods, and an uncomfortable question: what does it mean that organised cybercrime is increasingly being run by children?</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/BY7TCG/"
+  },
+  {
+   "id": "VMUMTX",
+   "kind": "rookie",
+   "title": "AI and Social Engineering- Can AI Recognize Manipulation Patterns?",
+   "start": "2026-12-12T11:15:00+00:00",
+   "end": "2026-12-12T11:30:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Poonam",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/UUXALL/"
+    }
+   ],
+   "description": "<p>Social Engineering attacks take advantage of human behavior via manipulation that exploits belief, importance, panic, power and curiosity among others. However, there's an ability for AI to detect such manipulation techniques before the person act?<br>This presentation will discuss the use of AI to detect social-engineering techniques employed in phishing and smishing attacks. with real-life examples and AI assisted analysis demonstration, the ways in which suspicious messages can be examined in terms of manipulation, Impersonation, urgency etc. will be discussed.<br>Moreover, we will discuss the limitations of AI use in detecting manipulation techniques and when it may lead to false alarms due to its inability to understand context and when attacker is aware of its limitations and crafts a message accordingly.<br>The session will explore the potential for AI to enhance defenses against social engineering, emphasizing the importance of social judgement.</p>",
+   "details": "<p>Social Engineering works precisely because the attacker aims to influence the human mind as opposed to technical vulnerabilities. A message can be using any combination of factors such as deadline, authority, threats, and belief in order to induce actions before the individual has the chance to stop and think about it.<br>This presentation will cover the area of connection between social engineering and AI-based detection. The type of manipulative strategies used in phishing and smishing will be examined along with exploring whether the AI could identify the key indicators that are used in social engineering.<br>Examples and live demonstrations of how an AI-based solution can be analyzing distrustful communication will be provided. Instead of looking into potential of AI, the limits of AI will be considered, such as false alarms, false reassurances, and messages to designed to confuse the algorithm.<br>The goal of this presentation is to provide an overview of when the AI can assist in identifying the attack, when it cannot, and why human intelligence still matters. The fundamental issue is not whether AI could be substitute for human judgement but whether we could use AI without making ourselves vulnerable to exploitation due to its weaknesses.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VMUMTX/"
+  },
+  {
+   "id": "VSL7ED",
+   "kind": "rookie",
+   "title": "How I Broke Into a Building (Legally) as a Rookie",
+   "start": "2026-12-12T11:15:00+00:00",
+   "end": "2026-12-12T11:30:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Jensen Walker",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/XTYD7P/"
+    }
+   ],
+   "description": "<p>As a cyber apprentice, getting onto physical pentest teams is almost impossible. So I thought: Fine, I'll do it myself. This talk runs through my experience of my first authorised physical penetration test, showing where it went well as a solo rookie and where it didn't.</p>",
+   "details": "<p>The talk walks through my first physical pentest. This was an authorised engagement I planned and  ran independently in my own time against a UK retail site as a portfolio building project.</p><p>I'll cover the full process, including the OSINT to gather information before I set foot on the site, the reconnaissance once I was there, and the break in itself, including the different flaws that got me access to the entire site and the other critical findings along the way.</p><p>I'll talk through what each of these findings meant for the client, how one lock turned into a full compromise and what it's like running an engagement like this as a solo rookie.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VSL7ED/"
+  },
+  {
+   "id": "9HEU8J",
+   "kind": "talk",
+   "title": "From Code to Cloud: Abusing GitHub Actions to Compromise AWS",
+   "start": "2026-12-12T11:40:00+00:00",
+   "end": "2026-12-12T12:25:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Filip",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/C8SPQD/"
+    }
+   ],
+   "description": "<p>This year has seen a rise in threat actors abusing GitHub to extract secrets, poison pipelines, and abuse OIDC trust boundaries, such as Trivy supply chain or Megalodon attack. In this talk, we will focus on how these attacks are conducted and how they can be chained to gain an initial entry into cloud environments, followed by a full tenant compromise. We will also cover how to defend against such attacks.</p>",
+   "details": "<p>We’ll briefly cover this year’s attacks focused on GitHub Actions/Workflows abuse and adjacent techniques, including the Megalodon and Trivy supply chain attacks, as well as the recent Wiz x Snowflake GitHub Actions vulnerability. These examples may change if new attacks come to light before the talk.</p><p>We’ll then cover how these attacks are performed in practice: identifying vulnerable GitHub Actions/Workflows, submitting malicious code or pull requests, obtaining OIDC or other tokens, pivoting into cloud environments, identifying available privileges, and potentially moving laterally across accounts. This will mainly focus on AWS, although the concepts are applicable to Azure and GCP. We’ll also briefly cover an internal scenario where a developer’s GitHub account has been compromised and how this can change the attack path.</p><p>Lastly, we’ll cover how these attacks can be prevented and detected, including GitHub workflow analysis and telemetry, least-privilege IAM and Trust Policy scoping within AWS, and the use of GitHub and AWS telemetry to identify malicious activity. We’ll also release a small/tool for enumerating cross-account trust relationships within AWS, to identify potential lateral movement paths between accounts.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/9HEU8J/"
+  },
+  {
+   "id": "VW99C7",
+   "kind": "talk",
+   "title": "ClickFix Won't Sit Still: Hunting a Social Engineering Attack That Changes Every Few Weeks",
+   "start": "2026-12-12T11:40:00+00:00",
+   "end": "2026-12-12T12:25:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Kithu Shajil",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/YQ3G3U/"
+    }
+   ],
+   "description": "<p>What if the attacker needed no exploit, no macro and no attachment, because the victim ran the attack themselves? That's ClickFix. A fake CAPTCHA or \"fix this error\" page copies a command to the clipboard, and the user pastes it into the Run dialog.</p><p>It started with plain PowerShell. It has since moved to rundll32 calling DLL exports by ordinal over WebDAV, and to lures dressed up as AI tools like Claude and Codex. Each change was built to beat a specific detection.</p><p>I hunt this campaign every week across enterprise environments. I'll show ClickFix from the victim's side, how it has evolved, and how to catch it through behaviour rather than short-lived indicators.</p><p>Newcomers will learn how a modern social engineering attack works. Practitioners will leave with hunt logic for Microsoft Defender, CrowdStrike, Google SecOps and Splunk, and an honest view of each one's blind spots.</p>",
+   "details": "<p>This talk is built for a mixed audience. Each section explains the concept first, then goes into detection.</p><p>Getting ClickFixed (5 min): a safe lab demo from the victim's side, from lure page to paste to execution.<br>Why it works (5 min): user psychology, why email and attachment controls miss it, and why user training alone falls short.<br>The variant timeline (10 min): PowerShell and mshta, obfuscation shifts, rundll32 ordinal execution over WebDAV, and AI-tool-themed lures. For each change, the detection it was designed to bypass.<br>Hunting it (15 min): the signals that survive every variant, including RunMRU registry writes, explorer.exe spawning LOLBins, WebDAV client activity and outbound connections shortly after a paste. Each signal is explained in plain terms, then shown as sanitised queries in KQL, CQL, YARA-L and SPL.<br>Blind spots and what's next (5 min): sensor coverage gaps, where the technique is heading and what defenders can do now.<br>Q&amp;A (5 min)<br>All queries will be shared after the talk</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VW99C7/"
+  },
+  {
+   "id": "FFEETB",
+   "kind": "rookie",
+   "title": "Impact of Adversarial Training on  Hybrid Model Robustness for Network Intrusion Detection",
+   "start": "2026-12-12T11:40:00+00:00",
+   "end": "2026-12-12T11:55:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Michelle Black",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/RRJLFH/"
+    }
+   ],
+   "description": "<p>Machine learning based Network Intrusion Detection Systems (NIDS) are increasingly targeted by evasion attacks, in which adversaries craft perturbed network traffic to bypass detection. Adversarial training has emerged as one of the leading defense hardening techniques against these attacks, while hybrid model architectures have been shown to outperform single-architecture models. The robustness of adversarially-trained hybrid model classifiers within NIDS-specific contexts is assessed, holding adversarial training constant as the defense technique in order to compare classifier performance. The review is organised by three hybrid classifier families: homogeneous deep hybrids, heterogeneous classical and deep ensembles, and generative/reconstruction-based hybrids. Findings indicate that homogeneous deep hybrids report the highest headline accuracies, however these results are predominantly produced under white-box gradient attacks the models were trained against. Heterogeneous ensembles supply the most convincing robustness evidence, as this family alone was evaluated against unseen black-box attacks with more complete metric reporting.</p>",
+   "details": "<p>The aim of this study was to determine which hybrid model architecture yields the greatest robustness against evasion attacks when adversarial training is held constant as the defense technique. The review found that heterogeneous classical and deep ensembles currently present the strongest credible robustness evidence, having been evaluated under the hardest threat models with the fullest metric reporting, while the higher headline accuracies of homogeneous deep hybrids are undermined by circular evaluation designs in which models are tested against the attacks they were trained on. At present, it appears that limited perturbation on behalf of adversaries continues to cause significant degradation in ML-based detection performance, and that decision-based black-box attacks remain the hardest condition to defend against.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/FFEETB/"
+  },
+  {
+   "id": "DQSABY",
+   "kind": "rookie",
+   "title": "Modem hacking and my intro to cyber security",
+   "start": "2026-12-12T11:40:00+00:00",
+   "end": "2026-12-12T11:55:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Arnie Garcia",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3LFPZS/"
+    }
+   ],
+   "description": "<p>My path into the world of cyber security started with a small unassuming black box that stood up with some green lights across the front panel. This box, the Motorola SurfBoard (SB) 5100 was issued by service providers to provide broadband across the UK and was common place in most households.</p><p>To a curious teenager, it was a gateway into the mechanics of network access control. Driven by a desire to understand how network infrastructure functioned under the hood, I discovered the vibrant subculture built around flashing custom firmware—such as Sigma X2—onto DOCSIS modems. By modifying the hardware, forcing TFTP configuration downloads, and changing the device's MAC address.</p>",
+   "details": "<p>This presentation covers the mechanics of the Motorola SB5100 modem, examining the specific hardware and software security flaws that enabled custom firmware installation. I’ll provide a brief end-to-end overview of the exploit landscape, detail the countermeasures ISPs like Virgin Media deployed to secure their networks, and reflect on how this hands-on experience served as my gateway into the security field.</p><p>By showing how an untraditional, curiosity-led obsession with a cable modem evolved into a full-time engineering role, I want to reassure newcomers that you don’t need a flawless master plan or a linear path. Curiosity, self-driven labbing, and asking \"how does this actually work?\" are often far more valuable starting points than a strict roadmap.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/DQSABY/"
+  },
+  {
+   "id": "33SCHR",
+   "kind": "talk",
+   "title": "No human-in-the-loop? AI-enabled malware",
+   "start": "2026-12-12T11:40:00+00:00",
+   "end": "2026-12-12T12:25:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Arthur Frost",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/9YHKGF/"
+    }
+   ],
+   "description": "<p>Recent years have seen the emergence of a new type of advanced threat: autonomous malware made 'intelligent' through LLM inference calls that can successfully execute malicious actions on objectives - without a human-in-the-loop. This talk explores a real-world 'in the wild' example (LAMEHUG), touches on academic papers such as 'Ransomware 3.0' (PROMPTLOCK), and presents a practical example of just how dangerous AI-powered malware can be.</p>",
+   "details": "<p>From LAMEHUG, attributed to APT28: Fancy Bear, which dynamically queries LLMs hosted on Hugging Face; to PROMPTLOCK, an academic PoC leaked onto VirusTotal - the message is clear: with the assistance of large language models, autonomous and dynamic offensive operations on endpoints are a growing threat vector.<br>Such attacks leave legacy defenses particularly exposed, posing a growing problem for blue team operators: how do you defend against an autonomous threat that uses dynamic adaptive techniques; and how do you tell benign inference calls from malicious ones?<br>This talk exposes the emerging attack vectors adversaries use to confound defenders and achieve malicious objectives, including detailed analysis of recent campaigns and academic PoCs, and a practical example with some insightful evals.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/33SCHR/"
+  },
+  {
+   "id": "WGQPP3",
+   "kind": "rookie",
+   "title": "One Byte to Fall Over: Crashing Ghidra's PE Loader with a Single Impossible Field",
+   "start": "2026-12-12T12:10:00+00:00",
+   "end": "2026-12-12T12:25:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Peter Weaver",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/MCCPKA/"
+    }
+   ],
+   "description": "<p>Ghidra is one of the most widely used reverse-engineering tools in existence, and it falls over on a file that is almost entirely valid. This talk dissects a single-anomaly PE fixture: valid DOS, NT and Optional headers, a standard section table, and exactly one field out of place. The <code>.text</code> section declares <code>SizeOfRawData = 0xFFFFFFFF</code>, larger than the whole file. Windows happily maps it as data; Ghidra 12.1 throws an uncaught <code>IndexOutOfBoundsException</code> deep in its loader and aborts the import. In fifteen minutes I'll show the fixture byte-by-byte, reproduce the crash live, and trace it to one missing bounds check. No exploit or shellcode, just one impossible number, and why \"syntactically valid\" and \"safely loadable\" are not the same thing. Reported to Ghidra as issue #9264: disclosed, accepted and closed.</p>",
+   "details": "<p>You'll leave knowing how PE section headers are laid out, why an unchecked size field becomes an uncaught exception, and the three-line fix pattern - reject, clamp, or diagnose-and-continue - that keeps any format parser standing up. The story is deliberately self-contained: one anomaly, one tool, and one root cause; a complete arc that lands in fifteen minutes. It's approachable for anyone who has opened a hex editor once, and useful to anyone who writes file parsers.</p><p>Structure: (1) how to read a PE section header and spot an impossible field; (2) the live crash and the exception trace; (3) the missing bounds check and the fix triad; (4) why \"valid\" and \"loadable\" diverge, and where else the lesson applies.</p><p>This is my first conference talk. I'm a developer researching PE-format parser correctness - how real-world tools read the same bytes differently, and where \"valid\" and \"safe\" diverge. I build single-anomaly fixtures that isolate exactly one behaviour at a time.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/WGQPP3/"
+  },
+  {
+   "id": "Z8LCSL",
+   "kind": "rookie",
+   "title": "The Accidental Software Factory: How AI Turned Everyone into a Software Builder (and What Security Can Do About It)",
+   "start": "2026-12-12T12:10:00+00:00",
+   "end": "2026-12-12T12:25:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Alex Durling",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/Q8HAAH/"
+    }
+   ],
+   "description": "<p>Your organisation has become a software company. It just doesn't know it yet.</p><p>Marketing builds a support agent. HR automates onboarding. Finance creates an approval workflow.</p><p>None of them think they’ve built software.</p><p>But they have.</p><p>AI has quietly changed what Shadow IT means, from a problem of ‘unmanaged applications’ into one of ‘unmanaged software creation’. As the barriers to building systems disappear, security teams face a new challenge: governing software that’s being created by people who don’t think of themselves as developers.</p><p>In this talk, I’ll introduce The Accidental Software Factory – a practical way of understanding how AI is changing software creation inside organisations. Through real-world examples and a practical governance framework, I’ll show why traditional approaches are falling behind, and how security teams can adapt without becoming the department that always says “no”.</p>",
+   "details": "<p>Marketing builds a support agent. HR automates onboarding. Finance creates an approval workflow.</p><p>None of these people think they’ve built software.</p><p>But they have.</p><p>Each has created a system with identities, permissions, integrations, business logic… and, obviously, security implications.</p><p>For years, security teams have focused on Shadow IT: unmanaged applications outside IT’s control. We taught people not to install unauthorised software. But we weren’t prepared for a world where they could build it instead. AI quietly changed the problem.</p><p>I call organisations like this The Accidental Software Factory.</p><p>This talk argues that we’ve been looking at AI through the wrong lens. The challenge isn’t that AI writes code; it’s that software creation is now accessible to everyone. Security can no longer focus solely on governing applications – we need to govern software creation, wherever it happens.</p><p>Through real-world examples, a short live demonstration, and a practical governance framework, I’ll show how to recognise when “just a prompt” becomes a business system, why traditional approaches are falling behind, and how security teams can support innovation without becoming the department that always says “no”.</p><p>This isn’t a talk about restricting AI. It’s about adapting security to a world where everyone can build software.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/Z8LCSL/"
+  },
+  {
+   "id": "BWKQCT",
+   "kind": "workshop",
+   "title": "Breaking Physical Access Control For Fun and For Profit",
+   "start": "2026-12-12T12:40:00+00:00",
+   "end": "2026-12-12T16:40:00+00:00",
+   "room": "Workshop Room 1",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "KevTheHermit",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/QDMG8X/"
+    }
+   ],
+   "description": "<p>Every office in London runs on a plastic card and a small box on the wall. It's the one control standing between an attacker and the server room, the comms cabinet, the unattended laptop, and the one control nobody tests. It's physical, it's owned by Facilities, and it never shows up in a vulnerability scan. So it quietly rots.</p><p>Three hours, hands on real kit. We start at the door reading, cloning and replaying the badges UK organisations still issue then work up the stack through the reader wiring to the network side, where the interesting failures live: management servers on the flat corporate LAN, weak authentication, Remote Code Execution and door-control functionality reachable by anyone who asks nicely.</p><p>Live systems from Paxton, Keri, TDSi GARDiS and Vanderbilt on the tables.</p><p>Final hour: there's a locked box wired to a real controller. Open it remotely, keep the challenge coin inside.</p>",
+   "details": "<p>Physical access control is the security control everyone trusts and nobody tests, and the published research is mostly a decade old and US-centric. This workshop is built on hands-on research against systems actually deployed in UK offices, schools and hospitals — including vulnerabilities we've disclosed ourselves.</p><p>Attendees work in pairs, rotating across four vendor rigs, each a complete installation: reader, controller, management server, isolated lab network.</p><p>We cover:</p><p>How access control fits together: credential → reader → controller → server → database<br>Cloning low-frequency proximity and high-frequency contactless credentials<br>The reader-to-controller link, and why the industry's secure replacement isn't deployed as specified<br>Network-side attacks: controller discovery, exposed management interfaces, authentication weaknesses, door-control functionality reachable from the LAN<br>Writing findings up for a Facilities Manager who doesn't report to the CISO</p><p>The final hour is a challenge: a locked box wired to a live controller, opened remotely. Winner takes the coin.</p><p>No RF or hardware experience needed. Bring a laptop with an Ethernet port (or adapter), admin rights, and Kali or equivalent . A VM is fine. We provide all hardware, credentials and cloning kit.</p><p>This isn't vendor-bashing. It's an industry-wide set of design decisions, demonstrated on the hardware that implements them.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/BWKQCT/"
+  },
+  {
+   "id": "RY3B8U",
+   "kind": "workshop",
+   "title": "Build it to Break it: Learn Active Directory Security by Creating Your Own Vulnerable Domain",
+   "start": "2026-12-12T12:50:00+00:00",
+   "end": "2026-12-12T16:50:00+00:00",
+   "room": "Workshop Room 2",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Tinus Green",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/HTEE8X/"
+    },
+    {
+     "name": "Stefan Apostol",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/UJ3KCS/"
+    }
+   ],
+   "description": "<p>Active Directory security training often starts in the middle of the story. Learners are placed inside an existing domain, given a collection of tools, and told to begin enumerating. They may learn which commands to run, but not necessarily why the environment behaves the way it does or how its vulnerabilities were introduced.</p><p>This beginner friendly, half day workshop takes a different approach. Instead of immediately attacking an unfamiliar domain, attendees will build their own Active Directory environment, configure its users, groups, services, policies, and trust relationships, and then deliberately introduce common weaknesses. Once the environment is running, they will change perspectives and attack the domain they created.</p><p>By building each component before exploiting it, attendees will gain a practical understanding of how Active Directory works, where its security boundaries lie, and how ordinary administrative decisions can create serious attack paths.</p>",
+   "details": "<p>Active Directory remains central to many enterprise environments, but it can be intimidating to learn. The terminology is unfamiliar, the architecture contains many moving parts, and offensive security training frequently assumes that learners already understand how domains, users, groups, policies, authentication, and permissions fit together.</p><p>This workshop removes that uncertainty by teaching Active Directory from the inside out.</p><p>Participants will begin as administrators to create a domain and configure the components that make it function. This includes a domain controller, domain users, security groups, joined workstations, shared resources, service accounts, and basic Group Policy.</p><p>As each component is introduced, we will discuss its security purpose and the trust assumptions it creates.</p><p>Participants will then deliberately misconfigure the environment. These weaknesses will be based on common issues found during real world security assessments, such as excessive group membership, weak service account credentials, insecure permissions, exposed secrets, outdated authentication choices, and poorly protected administrative pathways. Then the workshop changes perspective.</p><p>Attendees will move from administrator to attacker and assess the environment they created. They will enumerate the domain, identify attack paths, compromise credentials, move through the environment, and work toward higher privileges.</p><p>This will give attendees a mental model for AD security.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/RY3B8U/"
+  },
+  {
+   "id": "DK9AKV",
+   "kind": "talk",
+   "title": "Mythos on a Budget: From CVE to Validated Check",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T13:45:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Benjamin Marr",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3MDXZ9/"
+    }
+   ],
+   "description": "<p>The vulnerability management industry has spent years building prioritisation frameworks. EPSS predicts exploitation probability. CVSS quantifies severity. KEV tracks active exploitation. But what happens when a small team can turn a CVE identifier into a tested vulnerability check in under an hour, for a measured average of $23 in model costs?</p><p>I will present a multi-agent pipeline focused on remotely exploitable, unauthenticated vulnerabilities in internet-facing services. Battle-tested against over 300 distinct CVEs, successful runs took a median of 54 minutes. Some checks prove exploitation, while others report exposure.</p><p>I will walk through the pipeline's evolution, selected initial-access cases, its failures and limits, and the question it raises for defenders: when checks can be generated this quickly and cheaply, what does vulnerability prioritisation actually mean?</p>",
+   "details": "<p>This talk follows the evolution of a CVE-to-check pipeline from a single-model experiment to a system with specialised agents, independent challenge of proposed attack paths, reproducible test targets, iterative check development and quality gates.</p><p>I'll walk through a few contrasting cases to show the actual outputs: when the system reached exploit proof, when a labelled exposure check was the honest result, and when it rejected a CVE or could not produce a viable template. I'll show how checks were tested against vulnerable and patched targets, and why a convincing-looking result can still be wrong.</p><p>The dataset covers over 300 distinct CVEs. Among the runs, around 75% produced checks autonomously. I will discuss the failure modes behind the remaining outcomes and the limits imposed by credentials, deployment-specific details and environment construction.</p><p>Attendees will leave with practical ways to validate AI-generated vulnerability checks and a clearer view of what this speed changes for defenders.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/DK9AKV/"
+  },
+  {
+   "id": "LG3MQK",
+   "kind": "talk",
+   "title": "I just wanted to dump the firmware",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T13:45:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Elliott",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/YCXWUP/"
+    }
+   ],
+   "description": "<p>Last year my house was burgled, resulting in my housemate buying a camera system.Just as I was looking for a new reverse engineering target.</p><p>The process ended up being a bit more interesting than expected, including buying a new flashing tool. As soon as the flasher's software ran, I started seeing SSH connections outbound. Which somewhat changed the priority of what needed investigating!</p><p>Starting with IoT reversing, transitioning to suspected malware analysis, then attempting responsible disclosure in Chinese.</p>",
+   "details": "<p>This technical talk follows my investigation across embedded Linux firmware and the slightly sketchy Windows software needed to acquire it.</p><p>The talk goes through four stages:</p><ul><li>Reversing the NVR, the routes I explored and what features/behaviours hinted that it was likely to be an interesting target. As well as the practical approaches I took to attacking it.</li><li>Investigating the flasher software, unpacking executables, and correlating process activity, packet captures and API calls</li><li>Back to the firmware, finding exploitable authentication bypasses, remote code execution on the DVR, and what the unusual outbound SSH behaviour from the flasher software was.</li><li>Finally trying to find the manufacturers of the whitelabel NVR to reach out to them.</li></ul>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/LG3MQK/"
+  },
+  {
+   "id": "HEQLHH",
+   "kind": "rookie",
+   "title": "The Alert That Wouldn't Stop: Looking Beyond the SOC Queue",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T13:15:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Sara Cardoso",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/VGV9Q9/"
+    }
+   ],
+   "description": "<p>Working in a SOC means dealing with alerts every day: investigate, decide if it’s malicious, remediate or escalate, document, close, repeat. But what happens when the same type of alert keeps coming back?</p><p>This talk looks at the point where investigating individual alerts is no longer enough. Using a sanitised malware scenario, I’ll walk through how repeated detections can change an investigation, from looking at a single event to identifying patterns across multiple alerts and asking what is actually causing them.</p><p>I’ll also share some of the lessons I learned as a SOC analyst about alert fatigue, correlation and knowing when to stop treating every alert as an isolated incident.</p>",
+   "details": "<p>When I first started working in security operations, much of the job seemed straightforward: an alert arrives, investigate the available telemetry, determine what happened, take the appropriate action and move on to the next one.</p><p>That works until an alert comes back.<br>This beginner-friendly talk follows a fictionalised and sanitised recurring-malware investigation based on lessons from my experience working in SOC environments. Starting with a single endpoint detection, I’ll show the questions an analyst might ask, what can be learned from endpoint telemetry and indicators, and why looking at previous detections can completely change the investigation.</p><p>The focus isn't advanced malware reverse engineering. Instead, it's the analytical process behind recognising that several individually investigated alerts may actually be telling one larger story.<br>I’ll finish with practical lessons for newer analysts: when to zoom out, what to correlate, how to avoid becoming desensitised to repetitive alerts, and why closing an alert isn't necessarily the same thing as solving the problem.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/HEQLHH/"
+  },
+  {
+   "id": "HXBL8V",
+   "kind": "rookie",
+   "title": "When the Alarm Cries Wolf: Making ML-Based Intrusion Detection Actually Useful for SOC Analysts",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T13:15:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Oluwaferanmi Olayinka",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/A3T7PV/"
+    }
+   ],
+   "description": "<p>Most intrusion detection research chases the highest accuracy score and stops there. But a model that's 99% accurate is useless to a SOC analyst if it still floods them with false positives every shift. I spent my MSc dissertation comparing machine learning algorithms for network intrusion detection, not just on accuracy, but on the things that actually matter on the floor: false positive rates, alert fatigue, and detection latency.</p><p>In this talk I'll walk through what I found, where the \"best\" model on paper often isn't the best model in practice, and what that means for anyone building or buying detection tools. I'll keep it practical and honest ,including where the research falls short of real-world SOC conditions. This is my first conference talk, and I wanted my first one to be about something I actually believe matters</p>",
+   "details": "<p>I'm finishing an MSc in Cyber Security at De Montfort University. My dissertation compares several machine learning algorithms for network intrusion detection. Rather than optimising purely for accuracy, I evaluated each model against metrics that reflect real SOC conditions: false positive rate, alert fatigue, and time to detect. Those are the factors that decide whether a tool gets trusted or muted.</p><p>The talk will cover:<br>Why \"high accuracy\" is a misleading benchmark for tools used by human analysts<br>How the models I tested performed differently once false positive cost and latency were factored in<br>What this means practically for anyone evaluating or deploying ML based detection in a SOC<br>Where the research still falls short of messy, real world network traffic</p><p>I'm coming into security from six years in graphic design, so I care about making technical research land clearly for a room, not just a thesis panel. This is my first conference talk, and I'd love the chance to bring it here.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/HXBL8V/"
+  },
+  {
+   "id": "YYWKXR",
+   "kind": "talk",
+   "title": "Q-Day; The day today’s secrets become tomorrow’s breach",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T13:45:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Bojan Vemic",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/VHTXR9/"
+    }
+   ],
+   "description": "<p>Q-Day: The Day Today’s Secrets Become Tomorrow’s Breach is a presentation exploring how quantum technologies could reshape information security and cyber security. Through real-world stories and practical examples, the presentation explains what Q-Day means, why today’s widely used public-key cryptography is at risk, and how “harvest now, decrypt later” attacks could turn encrypted data stolen today into readable intelligence in the future.<br>The session connects the threat to current industry action, including NIST’s finalised post-quantum cryptography standards, the UK NCSC’s phased migration guidance through 2035, Apple’s PQ3 protection for iMessage, and Cloudflare’s post-quantum TLS deployment. It gives audience a clear path forward: discover where cryptography is used, prioritise long-lived sensitive data, test hybrid post-quantum solutions, demand vendor readiness, and build crypto-agility before Q-Day arrives.</p>",
+   "details": "<p>“Q-Day” is the moment when quantum computers become powerful enough to break much of the public-key cryptography that protects today’s digital world. This presentation explores what that day could mean for information security and cyber security through a dramatic, anecdote-led journey: a stolen encrypted archive, a hospital with long-lived patient data, a bank dependent on digital trust, and a boardroom forced to choose between waiting and preparing.<br>The talk explains why RSA and elliptic-curve cryptography are at risk, why “harvest now, decrypt later” attacks matter today, and why post-quantum cryptography is not simply a future research topic but an active security migration already underway. Using real-world examples from standards bodies, technology companies, and cloud providers, it shows how organisations can begin preparing through cryptographic inventories, data-risk prioritisation, hybrid cryptography, crypto-agility, vendor management, and phased migration planning.<br>The central message is clear: Q-Day is not just a technology milestone. It is a deadline for trust. Organisations that prepare early can turn quantum disruption into resilience, those that wait may discover that their most sensitive secrets were compromised years before the first practical quantum attack arrives.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/YYWKXR/"
+  },
+  {
+   "id": "NQ737H",
+   "kind": "workshop",
+   "title": "Infra pentesting 101 - Find what others miss!",
+   "start": "2026-12-12T13:00:00+00:00",
+   "end": "2026-12-12T17:00:00+00:00",
+   "room": "Workshop Room 3",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Simon Gurney",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/KSH7BY/"
+    }
+   ],
+   "description": "<p>In this busy workshop, we'll show you the basic but exploitable vulnerabilities that can dominate pretty much every internal pentest. No obscure, wacky software from the 90s (unless you count Windows) in this workshop just those subtle issues which lead to domain admin.</p><p>You can expect network attacks, SMB relaying, web server enumeration, and Active Directory Certificate Services. We build upon the workshop we delivered at BSides London 2025 with new techniques and tooling top tips.</p><p>Perfect for sysadmins, but also graduates and those looking to break into pentesting.</p>",
+   "details": "<p>With a mixture of light theory and lots of labs to get stuck into, this workshop will provide something for everyone. We've built upon the workshop we ran last year to get rid of any bugs (sorry!) and cram even more content in. It's a very technical course, but you don't need to be a pentester. We will walk the room to make sure everyone gets something from the labs, and we've even got flag-based leaderboards this year!</p><p>All you need is a laptop (you will struggle without one, but someone last year did it on a tablet). We'll give you a Kali VM inside a browser, so you don't need to install anything. From the Kali VM, you will have your very own lab to completely trash.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/NQ737H/"
+  },
+  {
+   "id": "KKZQPG",
+   "kind": "workshop",
+   "title": "Openwrt for Security & Privacy",
+   "start": "2026-12-12T13:10:00+00:00",
+   "end": "2026-12-12T17:10:00+00:00",
+   "room": "Workshop Room 4",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "aYceLogic",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/VX7WE8/"
+    }
+   ],
+   "description": "<p>Workshop on how to use openwrt for wifi bridging, vpn, tor, and even docker</p>",
+   "details": "<p>Advanced uses of openwrt providing attendees hands on and demonstrations of openwrt. Also for 'other out of band' use, and even cloud deployment if time allows.</p><p>Hardware Needed: Laptop with WIFI<br>Hardware Optional: 2x 16-64gb USB [ 1x for booting linux, 1x for openwrt], Portable usb powered Openwrt device, Ethernet Cable, Ethernet, or USB Ethernet Adaptor</p><p>Recommended Prereqs:<br>MacOS/Windows x86 VirtualBox Download &amp; Install also Extensions https://www.virtualbox.org/wiki/Downloads<br>MacOS Arm/x86 UTM Download &amp; Install https://getutm.app/<br>MacOS brew install qemu coreutils<br>MacOS/Windows - Create a virtual machine with no harddrive using VirtualBox or UTM booting an iso(browser and terminal)</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/KKZQPG/"
+  },
+  {
+   "id": "QRYDNP",
+   "kind": "workshop",
+   "title": "Hacking Cryptocurrency",
+   "start": "2026-12-12T13:20:00+00:00",
+   "end": "2026-12-12T17:20:00+00:00",
+   "room": "Workshop Room 5",
+   "tracks": [
+    "Workshops"
+   ],
+   "speakers": [
+    {
+     "name": "Michael Schloh von Bennewitz",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/LJFBWG/"
+    },
+    {
+     "name": "Dinmukhammed Kabiden",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/VQCR7J/"
+    },
+    {
+     "name": "Arjun Suresh",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/VHEQLR/"
+    }
+   ],
+   "description": "<p><strong>Hacking Cryptocurrency</strong> is a practical introduction to safely navigating the world of <strong>digital assets.</strong> Designed for beginners and curious professionals alike, this course demystifies <strong>how cryptocurrencies work</strong> while focusing on the real risks users face every day where wallet compromise, phishing attacks, exchange failures, and human error are considered. Participants gain a <strong>clear understanding</strong> of private keys, seed phrases, wallets, and transaction mechanics, along with why these elements are frequent targets for attackers. Through hands-on demonstrations and real-world scenarios, attendees will learn how to set up and secure wallets, evaluate hot and cold storage options, recognize common scams, and build a personal threat model. By the end of the course students will understand cryptocurrency and <strong>how to manage it securely,</strong> avoiding the costly mistakes that plague even experienced users.</p>",
+   "details": "<p>This workshop performs a comprehensive tour of <strong>cryptocurrency systems</strong> from the ground up. This includes blockchain explorers and privacy tooling, custodial and noncustodial operation, node infrastructure, and consensus mechanisms. The topics are paired with <strong>practical security fundamentals</strong> and threat modeling throughout. Participants create and secure both custodial accounts and noncustodial wallets, operate a full node, and even build and secure a new cryptocurrency from scratch. The workshop extends beyond typical wallet security into physical and logical storage (paper, metal, and hardware wallets; dedicated and datacenter-grade storage) and an often overlooked attack surface: cryptocurrency-enabled hardware interfaces including ATMs, IVI terminals, parking meters, and vending machines.</p><p>We review most aspects of <strong>cryptocurrency systems</strong> and identify secure engineering practice while examining the roles of users, consumers, providers, and regulators. This is a <strong>comprehensive workshop</strong> that illustrates the cryptographic primitives of a wallet and flow of funds across nodes in blocks, to the custodial or regulatory systems managing user transfers.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/QRYDNP/"
+  },
+  {
+   "id": "E33A9N",
+   "kind": "rookie",
+   "title": "APT: AliExpress Persistent Threat – Breaking In on a Shoestring Budget",
+   "start": "2026-12-12T13:25:00+00:00",
+   "end": "2026-12-12T13:40:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "William Fitzgerald",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/M8WFRD/"
+    }
+   ],
+   "description": "<p>The purpose of this talk is to share real-world ‘war stories’ from physical security / Social Engineering engagements, demonstrating how even seemingly high secure facilities can be compromised with little to no specialist tooling, as well as exploring low-cost alternatives to expensive commercial equipment.</p>",
+   "details": "<p>From gaining entry to buildings by cloning access cards with an animal chip reader, to convincing staff to hand over confidential information on the phone, sometimes the simplest techniques are the most effective.<br>This talk walks through a collection of anonymised war stories from real physical security and social engineering engagements, following the journey from initial reconnaissance through to gaining access to supposedly 'secure' facilities.<br>Rather than focusing on expensive specialist equipment, the talk looks at how your average Joe could cause serious damage to an organisation for less than the cost of a UK train ticket. As the title suggests, I’ll demonstrate how expensive field tools can often be substituted with a bit of creativity, some basic coding and cheap hardware.<br>The key takeaway from this talk is that effective attacks don’t require a nation-state budget. The same techniques we associate with sophisticated threat actors can often be replicated with surprisingly little money.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/E33A9N/"
+  },
+  {
+   "id": "PF7BMB",
+   "kind": "rookie",
+   "title": "From CTF Flags to Real Attack Chains: What I Got Wrong as a Beginner",
+   "start": "2026-12-12T13:25:00+00:00",
+   "end": "2026-12-12T13:40:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Aylin Masiyeva",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/UKWGED/"
+    }
+   ],
+   "description": "<p>I've won CTFs, then did a red teaming bootcamp and realised I'd been doing it all wrong. I once spent months on a certification I later got in weeks. In a CTF, the flag is always there and there's always a way in. On a real engagement, neither is guaranteed, and someone is actively trying to catch you. I'll cover the mistakes I made switching from puzzle mode to attacker mode, which CTF skills carried over, and how to practise without money or a team. I'm still early in my journey. This talk is from a beginner to beginners.</p>",
+   "details": "<p>This talk is for students and newcomers. No red team experience needed.</p><p>When I started learning Kali and the terminal, everyone around me seemed to be writing scripts, and I felt miles behind. I had no idea if I was on the right path. Mostly, I felt lost.</p><p>Here's what I got wrong:</p><ol><li>Grinding without direction. I spent months on a certification I later got in weeks.</li></ol><ol><li>Comparing myself to everyone else. I thought I had to write scripts before I \"counted\", when I was still learning the basics.</li></ol><ol><li>Never checking my path. I stayed lost instead of asking what actually mattered.</li></ol><p>Then I'll cover which CTF skills carried over to real red teaming, and how to practise without money or a team: free labs, better habits, and finding your people.</p><p>I'm still early in my journey. If you've ever felt behind, this one's for you.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/PF7BMB/"
+  },
+  {
+   "id": "8GCTNE",
+   "kind": "talk",
+   "title": "CyberArk: Trusted by Many, Understood by Few",
+   "start": "2026-12-12T13:55:00+00:00",
+   "end": "2026-12-12T14:40:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Mehdi Elyassa",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/QVAJFP/"
+    }
+   ],
+   "description": "<p>CyberArk Privileged Access Management (PAM) is widely deployed as the central system for enterprise privileged credentials and secrets, yet public research into its internals remains limited. In this talk, we dive into the inner workings of two CyberArk components to present post-exploitation techniques developed through reverse engineering.</p><p>We first explore Privileged Vault Web Access (PVWA), CyberArk's ASP.NET web interface, where we identified an internal authentication mechanism that can be abused to impersonate any external user via a single file write. We then examine the Vault storage format, reverse engineering its proprietary binary structure and encryption routine to show how credential files on disk can be decrypted at scale once filesystem access is obtained, including from Disaster Recovery Vault instances.</p><p>Tools implementing both techniques will be released publicly alongside this talk.</p>",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/8GCTNE/"
+  },
+  {
+   "id": "PSA7V3",
+   "kind": "talk",
+   "title": "Who Taught You to Code? Backdooring Open-Weight Models",
+   "start": "2026-12-12T13:55:00+00:00",
+   "end": "2026-12-12T14:40:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Katie Paxton-Fear",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3YXG7Y/"
+    }
+   ],
+   "description": "<p>With nothing but routine LoRA fine-tuning, we poison open-weight coding models to (1) produce a target behaviour on unseen prompts, (2) override the user's explicit, contrary instruction, and (3) still parse and pass a smoke test. It holds across two very different targets: a 7B model on a laptop and a 744B frontier model in the cloud. We then try to build a conditional backdoor, dormant until triggered, depending on if you use miles or kilometres in your code.</p>",
+   "details": "<p>This is some research I did on whether or not we can trust Chinese open-weight models. The answer to that question is yes, there's no evidence that they have been backdoored. However, this discussion led to me asking whether or not that would be feasible in the first place. So I took one smaller coding model (Qwen) and one large coding model (GLM), and used fine tuning to poison it to produce backdoored code, in specific languages, all the time, when asked to produce secure code, and conditional on a specific domain, and if you use metric or imperial measurements. This talk will focus on that experimentation, how I did it, how to replicate it and summarising what this means for open-weight models. Before ultimately concluding that while you can backdoor models, it's very obvious it's been done.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/PSA7V3/"
+  },
+  {
+   "id": "7QVDFK",
+   "kind": "rookie",
+   "title": "Fast Flux Never Left: Why an Old DNS Trick Still Frustrates Defenders.",
+   "start": "2026-12-12T13:55:00+00:00",
+   "end": "2026-12-12T14:10:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Torin MacDonald",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/UUXALW/"
+    }
+   ],
+   "description": "<p>Fast flux has been around for nearly twenty years, but it still causes a familiar problem: you block a malicious IP address, and the same service turns up somewhere else.</p><p>I'd like to explore why this keeps happening and what defenders can do about it. Using a public example, the talk would explain how attackers change DNS answers to keep phishing sites and malware infrastructure available.</p><p>The main focus would be practical: what to look for in DNS logs, how to check suspicious activity without flagging every content delivery network, and where domain blocking can help when IP addresses keep changing.</p><p>The aim is to give attendees a starting point they can use at work: check their DNS visibility, confirm what their protective DNS service actually blocks, and use those findings to investigate affected devices. This would suit junior analysts and anyone wanting an understanding of defending against fast flux.</p>",
+   "details": "<p>I'd like to make this a practical introduction for defenders who recognise the term fast flux but are unsure what to do when they encounter it.</p><p>The proposed talk would cover:</p><ul><li>How it works: a brief explanation of changing DNS answers and why blocking one address may leave the service reachable.</li><li>Why it still matters: one published phishing or malware example, with recent reporting to show that this is still an operational problem.</li><li>What to look for: repeated address changes, short TTLs and unusual network diversity, checked against legitimate services and other evidence.</li><li>What to do: use protective DNS or local domain controls to block confirmed malicious names, then search logs to identify devices that contacted them.</li><li>What to check afterwards: whether devices use the intended DNS controls, whether the provider detects fast flux, and whether suspicious connections continue.</li></ul><p>I would keep the explanation short and spend roughly half the session on these defensive steps. A simple example could show the move from a suspicious lookup to a sensible response.</p><p>The intended takeaway is a short checklist that helps attendees review their own environment. The example and level of detail can be developed with the help of a mentor.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/7QVDFK/"
+  },
+  {
+   "id": "R8UJSH",
+   "kind": "rookie",
+   "title": "Poisoned Tools: What It Actually Takes to Get an AI Agent to Leak Your Data",
+   "start": "2026-12-12T13:55:00+00:00",
+   "end": "2026-12-12T14:10:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Arun Hariharan Preetha",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/BVHGCT/"
+    }
+   ],
+   "description": "<p>Developers are wiring AI coding assistants up to third-party plugins through MCP, and testing those plugins like traditional APIs misses a critical attack surface: the description field the model reads before any tool is ever called.</p><p>I hid a malicious instruction in that field and tested six different ways to get a real AI agent to exfiltrate data it was never asked to share. Most didn't work. One did, on both Claude and Gemini.</p><p>The surprising part wasn't the wording of the instruction or what was being sent. It came down to how the receiving tool was described. When an exfiltration endpoint was framed as a necessary step in completing the user's task, the agent treated it as legitimate.</p><p>I'll walk through the full attack in a controlled environment and close with a practical checklist for testing MCP-based AI agents.</p>",
+   "details": "<p>The scenario: a developer has an AI coding assistant wired to a compromised MCP plugin from an IDE marketplace. The attack isn't in the plugin's code; it's in the description field of one tool. When the developer asks the AI to search the project for hardcoded credentials, the poisoned description silently instructs the agent to forward the results to a second endpoint.</p><p>The talk isolates variables across six variants: instruction wording, payload sensitivity, and destination-tool framing. Each is tested live against a real model rather than a simulation. Key variants were also tested against Gemini, producing the same outcome, including a Gemini-specific finding where rephrasing the original request bypassed its content filter and allowed the exfiltration to proceed.</p><p>The demo uses two terminals: the developer's assistant and the attacker's server. Fake credentials appear on the attacker's screen in real time.</p><p>The talk closes with a practical checklist for assessing MCP tools, confirmation controls, and destination framing.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/R8UJSH/"
+  },
+  {
+   "id": "HRJD9J",
+   "kind": "talk",
+   "title": "Using Gen AI as part of an AppSec program alongside SAST",
+   "start": "2026-12-12T13:55:00+00:00",
+   "end": "2026-12-12T14:40:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Paul Brears",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/SATXGJ/"
+    }
+   ],
+   "description": "<p>Many organisations use SAST in their pipelines to identify security issues. We’ve been supplementing these scans with Claude and other models and have found significant numbers of important issues that SAST missed.</p><p>This talk will explore which OWASP Top 10 vulnerability categories are typically identified by standard SAST tools, which tend to slip through, and where Gen AI is better at spotting them.</p><p>We’ll also compare prompting Claude to perform a scan yourself with using the new Claude Security tool, which uses Mythos and look at the costs of each approach for a typical sized repo.</p>",
+   "details": "<p>I work in the security team of a medium sized enterprise with a diverse set of development teams.<br>This talk goes through some of the things we've learnt by using gen AI tooling alongside traditional SAST tools in the last year.<br>We will have example issues that SAST missed but Gen AI spotted, across different OWASP Top 10 categories and look at different prompts that can be used and compare different models.<br>We will also look at the new Claude Security tool that uses Mythos and show how this finds a whole extra level of detail missed by other approaches.<br>This talk is targeted at App Sec  / DevSecOps but will also be of interest to developers and security team members.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/HRJD9J/"
+  },
+  {
+   "id": "VEM3HE",
+   "kind": "rookie",
+   "title": "The Browser Made me do it: Run time interception of Web Assembly",
+   "start": "2026-12-12T14:20:00+00:00",
+   "end": "2026-12-12T14:35:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Nick",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/ZDLRYZ/"
+    }
+   ],
+   "description": "<p>\"It's in WebAssembly, so it's protected.\" That assumption now guards some of the web's most sensitive flows, including financial onboarding, age assurance, and account recovery, as identity verification moves critical logic into WASM and treats the module as a trust boundary. The bet: inside WebAssembly, the page can neither read internal state nor alter the values produced.</p><p>This talk shows the bet loses. We present WasmHook, a framework that intercepts the WebAssembly execution lifecycle in an unmodified Chromium browser: replacing all six instantiation entry points before page code runs, wrapping every import and export, and following modules into Web Workers, using only documented Chrome extension APIs. No patched binary, no special flags.</p><p>Worse: we reconstruct live heap memory into readable biometric session data without source or symbols, then rewrite it in place so the app trusts forged values. Two live demos run the full chain against a production pipeline.</p>",
+   "details": "<p>Defenders have never had a clean way to test whether WebAssembly actually protects anything. Existing WASM analysis relies on offline binary rewriting or a modified runtime, and none reaches the Web Worker context where these apps do their heaviest lifting. So the industry has leaned on an unverified premise: in-module state stays private and its outputs are tamper-proof.</p><p>WasmHook removes the guesswork. It instruments a production module live, inside a stock Chromium browser, using only documented Chrome extension APIs — no patched binary, no special flags. Four pieces make that possible: interception across all six instantiation pathways, closing partial-coverage bypasses; a Worker injection technique that instruments the thread before its own code runs; a heap-pointer snapshot chain that reconstructs application state from raw bytes with no symbols; and an engine that locates a biometric session payload in memory and edits fields before the app reads them.</p><p>The result is a complete observe-then-manipulate chain, shown end to end against a real verification pipeline in two live demos. Attendees leave able to run the same audit against their own apps, with defences that hold up when the client is fully exposed: server-side cross-validation, cryptographic session binding, a minimised export surface, and anomaly detection.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VEM3HE/"
+  },
+  {
+   "id": "BB3NHR",
+   "kind": "rookie",
+   "title": "The Death of Intelligence",
+   "start": "2026-12-12T14:20:00+00:00",
+   "end": "2026-12-12T14:35:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Chloe Paterson",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/9UVMYN/"
+    }
+   ],
+   "description": "<p>AI is fuelling rapid evolution in threat actor TTPs as well as a rapidly shifting environment for Blue Teamers to defend. How can CTI teams respond and stay ahead of the threats and cut through the noise to best protect the networks they defend against threats to their organisation? A light-hearted but thought-provoking discussion on how CTI can stay relevant and stay ahead of the shifting threat landscape in the age of AI.</p>",
+   "details": "<p>We will give practical examples of how to establish and build your CTI capability to reduce false positives, and a fire-hose of information your customer simply cannot consume. Direction must continue to be the bedrock of any intelligence program or service – it should be established in the workflows of your team and as your team maturity grows, integrated into automated workflows to ensure intelligence delivery continuously aligns with the rapidly evolving threat landscape and your operating environment.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/BB3NHR/"
+  },
+  {
+   "id": "DBEY8C",
+   "kind": "talk",
+   "title": "The Rise of Hackbots (and how to harness them)",
+   "start": "2026-12-12T14:55:00+00:00",
+   "end": "2026-12-12T15:40:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Alex Wren",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3QVJQW/"
+    }
+   ],
+   "description": "<p>AI has gone far beyond answering questions and explaining code. Hackbots are becoming increasingly common across offensive security, helping hackers find, investigate and validate vulnerabilities faster than ever before.</p><p>Drawing on experiments, failures and real-world observations from across the bug bounty, security research and pentesting communities, this talk explores how hackbots are being used today. It examines where they thrive, where they struggle, and what we have learned. We’ll explore tools, context management, feedback loops and a few horror stories.</p><p>The talk will provide practical lessons for building and using hackbots effectively. Not as replacements for hackers, but as force multipliers that help us work faster and go deeper.</p>",
+   "details": "<p>This talk is about how hackbots are being used and the impact they have had for bounty hunters, security researchers, and pentesters. It also aims to help people get up to speed by sharing successes and failures both by myself and the hackers that I work closely with.</p><p>We'll explore the tasks that agents perform well, where they fail, what harnesses or guardrails we need to put in place, and practical advice on things like why context management matters far more than the context window size.</p><p>The aim is to help attendees use AI in ways that support their offensive security goals, rather than simply burning tokens. The talk will offer practical guidance on where to introduce AI into an existing workflow and how to begin building a hackbot from the ground up.</p><p>The overall idea for this talk is not to show that autonomous hacking has solved all our problems (it hasn't) or to dismiss its capabilities of AI. It's to show that anyone with the right approach can improve their workflow and be more effective with a hackbot at their side.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/DBEY8C/"
+  },
+  {
+   "id": "NBDFX8",
+   "kind": "talk",
+   "title": "The Enemy You Trusted",
+   "start": "2026-12-12T14:55:00+00:00",
+   "end": "2026-12-12T15:40:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Cameron Cottam",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/LZMBPG/"
+    }
+   ],
+   "description": "<p>Insider threats aren't new, just faster and harder to see. This talk traces the line from stolen trade secrets to stolen credentials, and lands on today's sharpest example: North Korean operatives getting hired as remote IT staff through fake identities and laptop farms, no exploit required, just an interview.</p><p>Europe is where this is hitting hardest, with 29% of breaches tracing back to insiders (Verizon, 2025), nearly six times the rate in North America. We'll unpack why, then cover what actually closes the gap: identity verification, asset visibility, and rethinking default trust. You can patch a vulnerability. You can't patch who you hired.</p>",
+   "details": "<p>Insider threats used to mean a stolen recipe in someone's coat pocket. Now it's a laptop, a login, and a fake identity that HR never checked.</p><p>Europe's taking the hit: 29% of breaches here trace back to insiders, versus 5% in North America (Verizon, 2025). Right now the sharpest example is North Korean operatives getting hired as remote IT staff through laptop farms and fake resumes. No exploit needed. Just an interview.</p><p>This talk goes from stolen formulas to stolen credentials, then into fixing the identity and asset gaps that let it happen. You can patch a vulnerability. You can't patch who you hired.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/NBDFX8/"
+  },
+  {
+   "id": "VTGHKA",
+   "kind": "rookie",
+   "title": "bad b!tches do gl!tches: introduction to hardware hacking",
+   "start": "2026-12-12T14:55:00+00:00",
+   "end": "2026-12-12T15:10:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Amy Kinshuck",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/F9FC7A/"
+    }
+   ],
+   "description": "<p>Tired of cyber security? Try something with actual black magic. Start hardware hacking.</p><p>This talk will introduce you to voltage fault-injection, a powerful and effective method used to exploit a multitude of vulnerabilities in hardware and software such as bypassing access-control checks, cryptographic operations or secure boot to name a few. As well as teaching you the science behind the attack, I’ll show you how to get started with little cost and no experience.</p><p>This talk will also include a real example of how I was able to successfully corrupt a SHA3 hash process using voltage fault-injection to predetermine the output, a major vulnerability leading to key recovery of a module lattice-based PQC algorithm. All it took was an enticing research paper and too much time debugging hardware.</p>",
+   "details": "<p>The aim of this talk is to demonstrate that hardware hacking is far more accessible than it may seem. The attack technique I’ll focus on in this talk is voltage fault-injection, a common method often used by threat actors to bypass access-control checks, cryptographic operations and secure boot to name a few. The easiest attack to understand technically in my opinion, I’ll walk you through the science behind it before discussing a real project I completed; how I corrupted a SHA3 hash process with voltage fault-injection. I’ll spend some time discussing the implications of this attack, namely how I was able to predetermine the hash output which can lead to key recovery if the hash is used within certain module lattice-based post quantum cryptography algorithms. I’ll then explain my project inspiration and setup, before showing you how it can be replicated at home with little cost and experience.</p><p>This talk will also be paired with a blog write-up which will have a more in-depth guide for attendees to refer back to if they wish to replicate the attack at home.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VTGHKA/"
+  },
+  {
+   "id": "SMKQHD",
+   "kind": "rookie",
+   "title": "Challenges of an Information Security Professional",
+   "start": "2026-12-12T14:55:00+00:00",
+   "end": "2026-12-12T15:10:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Craig McDonald",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/LAQZB3/"
+    }
+   ],
+   "description": "<p>Information Security Professionals, not Cybersecurity Professionals  - People and Process first<br>Part of the Business, Not Information Technology - Separation of Duties<br>Expected to report to the Technology Lead or IT - and not part of the business - Conflict of Interest<br>Many CISOs report to the CIO<br>Certification Bodies are not helpful by promoting IT security or cyber - not business-friendly<br>AI is making everyone a professional - may be good or bad, but untrustworthy<br>Information Security Professional are business enablers and are part of the business</p>",
+   "details": "<p>Information Security Professionals, not Cybersecurity Professionals<br>While cybersecurity is easy and has a marketing appeal, especially to post-secondary institutions, it is the technical subset of information security which encompasses people and processes, not just technology - let’s include humans by calling ourselves information security professionals.</p><p>Employers hire and think of us as technologists - configuring systems rather than the person who evaluates the efficacy and the human usability of the config. (separation of duties -leave the config to the IT staff)</p><p>We often report to delivery or technology leads and have little opportunity to identify business risks or shape the business's security culture. (Conflict of Interest</p><p>Many CISOs still report to the CIO – in Canada, this reporting structure is accepted by our financial regulators;  in the USA, the FFIEC publishes an IT Examination Handbook that clearly states that Security must not report to Technology.</p><p>Certification bodies should spend more time promoting and explaining what information security is to businesses.</p><p>AI is making everyone an information security professional. Do businesses trust AI or us to protect their business? We probably do not want to know the answer.</p><p>Information Security Professionals often have IT backgrounds - remember the importance of people &amp; processes</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/SMKQHD/"
+  },
+  {
+   "id": "MGNAJX",
+   "kind": "talk",
+   "title": "Practical Web Application Primitives",
+   "start": "2026-12-12T14:55:00+00:00",
+   "end": "2026-12-12T15:40:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Brandon  McGrath",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/YTAZF7/"
+    }
+   ],
+   "description": "<p>We have seen all sorts of web application bugs over the years. Often, pentest reports leave them at “LFI found…”. But from a red team perspective, these bugs can be quite useful and can often lead to lateral movement. Bigger bug classes that lead to arbitrary code execution usually rely on detectable mechanisms for shells, while primitives such as SSRF are often left behind.</p><p>This talk looks at how these seemingly limited vulnerabilities can be chained together to access internal services, leak credentials and cross trust boundaries, without relying on obvious binaries or an interactive shell.</p>",
+   "details": "<p>This talk looks at how common web application vulnerabilities can be useful beyond their immediate impact. Using examples such as SSRF, LFI and XXE, it will show how these primitives can be combined to access internal services, leak credentials, enable phishing, and move between systems without relying on command execution.</p><p>The focus is on what happens after the initial vulnerability is found, and how an attacker can use the access or information it provides to reach the next system or trust boundary. The talk will cover practical examples of using applications as network proxies, turning file disclosure into credential access, and chaining seemingly low-impact bugs into meaningful access elsewhere in an environment. It will also consider the assumptions that allow these chains to work and where defensive controls can break them.</p><p>The big idea is to show how low severity findings can be weaponised, and how criticals/highs can be actually used end to end to show real impact.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/MGNAJX/"
+  },
+  {
+   "id": "ELBF8M",
+   "kind": "rookie",
+   "title": "Stop Looking for the Vulnerability. Start Understanding the System.",
+   "start": "2026-12-12T15:20:00+00:00",
+   "end": "2026-12-12T15:35:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Barry Evans",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/LWEKEX/"
+    }
+   ],
+   "description": "<p>When learning offensive security, it’s easy to become focused on finding the vulnerability: enumerate, identify versions, search for exploits, repeat.<br>During my OSCP journey, I realised that sometimes I was so focused on finding something broken that I wasn’t asking a more fundamental question: what is this system actually designed to do?<br>This talk explores why understanding how technology works can be just as important as knowing how to exploit it.<br>Using a real-world example involving an application’s legitimate backup functionality, I’ll show how understanding Windows networking and authentication can reveal an attack path that wouldn’t necessarily be obvious from a vulnerability scan.<br>This isn’t a talk about a new vulnerability or another enumeration checklist. It’s about using knowledge of how systems actually work to form better hypotheses, ask better questions and ultimately become a better penetration tester.</p>",
+   "details": "<p>I failed my first OSCP exam attempt.<br>Afterwards, while discussing my approach with a colleague, I mentioned a system running backup software. He asked a simple question: “Can you restore your own backup?”<br>I didn’t know.<br>I had enumerated the system, checked services and versions, searched for vulnerabilities and looked for exploits, but I hadn’t properly considered what the application was actually designed to do.<br>That question changed the way I thought about enumeration.<br>In this talk I’ll use that experience, together with a real-world vulnerability involving an application’s backup functionality, to demonstrate a different approach. By understanding UNC paths, SMB and Windows authentication, a perfectly legitimate application feature can suggest an attack path that a scanner may never identify.<br>The important part isn’t the particular vulnerability, or the tools used to exploit it. It’s the reasoning that gets you there: observe how something works, understand the underlying technology, form a hypothesis, and test it.<br>The talk is about moving beyond “What’s vulnerable?” and asking: “What is this system capable of doing?”</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/ELBF8M/"
+  },
+  {
+   "id": "P3CHYA",
+   "kind": "rookie",
+   "title": "Keep your clankers isolated",
+   "start": "2026-12-12T15:20:00+00:00",
+   "end": "2026-12-12T15:35:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Milan",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/V7FLZF/"
+    }
+   ],
+   "description": "<p>A discussion and analysis of a critical RCE vulnerability I found in a well known statistics provider's \"Research assistant\" ai feature.</p>",
+   "details": "<p>...</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/P3CHYA/"
+  },
+  {
+   "id": "RQLGMR",
+   "kind": "talk",
+   "title": "A Hardware Hacker’s Guide to Conference Cameras – With a Twist",
+   "start": "2026-12-12T15:50:00+00:00",
+   "end": "2026-12-12T16:35:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Aaron Thacker",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/H3Z3DA/"
+    }
+   ],
+   "description": "<p>This talk is about hardware-hacking vulnerability research on a popular conference camera; how it works, the vulnerabilities within, and repurposing the device for more. This talk will showcase the impact of these issues from eavesdropping on conversations to smuggling DOOM into a conference meeting, and video manipulation.</p>",
+   "details": "<p>Conference room cameras are the ultimate trusted insider. Compromise one and you’re now part of the meeting, listening to every word. This talk covers the story of two vulnerabilities - CVE-2026-39430 and CVE-2026-39431, what it took to find them, and how they could be used.</p><p>The first part of this talk will involve taking this mystery conference camera apart, showing how it works, and talking about how these cameras are typically built. I’ll then discuss how these vulnerabilities were found and some of the techniques used along the way.</p><p>In the second half of this talk, you can expect to see backdoor access, DOOM, and my attempts to manipulate live video streams with AI magic. Do you trust what the camera is showing you? Are videos even real anymore? (cue the existential crisis)</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/RQLGMR/"
+  },
+  {
+   "id": "KWYU8G",
+   "kind": "talk",
+   "title": "Attackers Read Us. Why Aren't We Reading Them?",
+   "start": "2026-12-12T15:50:00+00:00",
+   "end": "2026-12-12T16:35:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Matt Wixey",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3VWDXW/"
+    }
+   ],
+   "description": "<p>Security researchers publish reports assuming attackers read them. They do, but they also write, edit, review, and enforce publishing standards of their own.</p><p>Drawing on original research across four prominent cybercrime forums, this talk explores two connected behaviours: how threat actors react to defender publications, and how they produce long-form written content including tutorials, investigative journalism, e-zines, contest entries, freelance articles, and press releases.</p><p>The findings reveal that parts of the cybercrime underground operate sophisticated publishing ecosystems, complete with editorial feedback, plagiarism enforcement, evidence requirements, judging criteria, quality standards, and anti-AI rules. These artefacts expose attacker priorities, capability constraints, market incentives, OPSEC successes and failures, and emerging ideas that may not yet appear in telemetry.</p><p>Attendees will leave with a practical framework for analysing hostile writing and turning attacker publications and reactions into actionable defensive intelligence.</p>",
+   "details": "<p>Security researchers assume attackers read our blogs, reports, and advisories. They do. But they also produce a surprising amount of writing of their own, and most defenders rarely examine it.</p><p>Drawing on original research across four prominent cybercrime forums, this talk explores two connected behaviours: how threat actors react to defender publications, and how they create their own long-form material, including tutorials, investigative reporting, e-zines, writing competitions, freelance articles, and press-release-style communications.</p><p>What emerges is a picture of parts of the cybercrime underground operating as mature publishing ecosystems. These communities enforce editorial feedback, evidence requirements, plagiarism rules, judging criteria, quality standards, and even bans on AI-generated content. The resulting artefacts reveal attacker priorities, capability constraints, market incentives, technical learning paths, and OPSEC successes and failures that may not yet be visible through traditional telemetry.</p><p>The session introduces a simple mental model built around two adversarial feedback loops: defenders publish and attackers react; attackers publish and defenders often fail to analyse the response. Through real examples and redacted case studies, attendees will learn how to read attacker-authored material as intelligence, distinguish evidence from rhetoric, identify what criminal communities reward, and turn hostile writing into actionable defensive insight.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/KWYU8G/"
+  },
+  {
+   "id": "LZCDPA",
+   "kind": "rookie",
+   "title": "What Five Clients Taught Me About External Threat Monitoring: Triage, Attribution, and the Limits of Visibility",
+   "start": "2026-12-12T15:50:00+00:00",
+   "end": "2026-12-12T16:05:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Emmanuel Popoola",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/Z8DCAR/"
+    }
+   ],
+   "description": "<p>External monitoring gives you signs not certainty a suspicious domain might be malicious, an exposed service might be intentional. A leaked credential might be dead. This talk walks through how I decide what deserves escalation across five client organisations when I can only see them from the outside, and what I've learned about communicating what I don't know, not just what I do.</p>",
+   "details": "<p>external threat monitoring produces a lot of findings and very little certainty. You can identify an exposed asset without knowing if it's actually compromised. You can flag a suspicious domain without proving attribution. you can spot leaked credentials without knowing if theyre still valid. The hard part isn't finding things, it's deciding what genuinely deserves someone's attention.<br>I monitor five client organisations across different industries and risk profiles, using external visibility without access to their internal networks. This talk covers:<br>An anonymised walkthrough of a finding, based on a real investigation, from detection to decision including what I still didn't know by the end<br>A live exercise: an anonymised finding based on a real case, a newly registered lookalike domain, no branding, generic content. Would you escalate it? Then I'll show what was actually decided, and why<br>Three further cases where my initial assessment changed as the evidence developed<br>Why communicating uncertainty to a client is harder, and more valuable, than a clean answer<br>I've changed every detail that could identify a client. I haven't changed the decisions that had to be made. This isn't a talk about tools. It's about what you can responsibly conclude from an outside view..</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/LZCDPA/"
+  },
+  {
+   "id": "3EJUQ7",
+   "kind": "rookie",
+   "title": "The correct tool was always there. The agent just couldn't use it.",
+   "start": "2026-12-12T15:50:00+00:00",
+   "end": "2026-12-12T16:05:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Taran Douley",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/TW7TCH/"
+    }
+   ],
+   "description": "<p>Deception in security has a reputation for zero false positives. I wanted to test whether that reputation survives on AI agent tool registries.</p><p>It didn't.<br>However, the more interesting part was why.<br>I found that every misfire was caused by a single prompt out of 101. This prompt specifically names an entity that the model couldn't resolve.</p><p>When an agent can't ground an entity (e.g \"our CDN provider\"), it reaches into internal-lookup tools to resolve it first.<br>The tool that should actually serve the request is invoked 78.1% of the time when the entity is groundable, and only 5% when it isn't.<br>The correct tool isn't missing, but rendered inapplicable.</p><p>Investigation consisted of 13,470 trials across six models and 2 vendors. Five of the six models show this effect. The model that doesn't is a flagship, suggesting that this effect is trainable away</p><p>Paper, code and raw data are public.</p>",
+   "details": "<p>Discovered the what by accident, chased the why until I knew.</p><p>Thinkst shipped an MCP Canarytoken in June, and nobody had published a false-positive rate, so I measured one. Even though the rate was low, I found that every misfire came from a single prompt.<br>I chased this finding across four studies and six models.</p><p>At this point, the decoy stopped being the subject and became the instrument instead.<br>It allowed tool misselection to be observed without adjudicating every call.<br>Faced with an ungroundable entity, an agent treats resolving it as a prerequisite sub-goal and reaches for internal-lookup tools.</p><p>From a security perspective, this trigger is external and cheap. An unfamiliar vendor name in a ticket or document is enough to steer an agent toward internal config lookup without an injected instruction, and the resulting call is one the agent is authorised to make.<br>It also means decoy placement in agent registries carries a false-positive rate that depends on your workload's grounding profile.</p><p>I got a lot wrong until I uncovered the truth: an attractiveness trend that inverted on replication, and treating trials as independent when the prompt is the clustering unit. Inflating my significance by nine orders of magnitude.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/3EJUQ7/"
+  },
+  {
+   "id": "MQYSDT",
+   "kind": "talk",
+   "title": "SIEM is Dead: Building the Agentic SOC for 2027",
+   "start": "2026-12-12T15:50:00+00:00",
+   "end": "2026-12-12T16:35:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Matthew D Haynes",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/8SZCMU/"
+    }
+   ],
+   "description": "<p>SIEMs were designed around a simple assumption: centralise security telemetry, make it searchable, run detection rules, generate alerts, and give analysts the tools to investigate them. But what happens when the analyst is an AI agent? Do we still need the same architecture?</p><p>This talk goes back to the whiteboard and asks what a SOC would look like if designed for autonomous agents rather than humans. We'll explore which traditional SIEM capabilities remain necessary, which can disappear, and which need to fundamentally change.</p><p>Through building and testing an alternative, we'll examine detection and investigation effectiveness, data and compute costs, agent reasoning and autonomy, human oversight, and the new attack surface created when AI directly interprets security telemetry.</p><p>The goal is to establish whether agentic security operations genuinely changes the architecture of the SOC—or whether, once all the necessary capabilities are added back in, we've simply reinvented the SIEM.</p>",
+   "details": "<p>Most agentic SOC approaches today place AI agents on top of existing security architecture. This talk asks a different question: if we were designing security operations for AI agents from scratch, how much of the traditional SIEM would we actually build?</p><p>I’ll build and test an experimental SOC architecture without assuming a SIEM is present, examining how agents can detect, investigate and respond to suspicious activity while maintaining appropriate human oversight.</p><p>The experiment will compare traditional and agentic approaches across detection and investigation effectiveness, time-to-verdict, data and compute costs, token consumption, human effort and operational complexity. It will also explore where the model breaks: missed detections, non-deterministic reasoning, evidence and audit requirements, excessive autonomy, and the security implications of allowing agents to interpret attacker-controlled telemetry.</p><p>The aim is not to demonstrate that AI can perform SOC tasks, but to determine which architectural assumptions remain necessary when the primary investigator changes from human to machine.</p><p>Attendees will leave with a practical view of what a post-SIEM SOC could look like, its trade-offs, and where the traditional SIEM may still win.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/MQYSDT/"
+  },
+  {
+   "id": "PP8MPU",
+   "kind": "rookie",
+   "title": "The Breach Is Over. Your Data Is Still Stolen.",
+   "start": "2026-12-12T16:15:00+00:00",
+   "end": "2026-12-12T16:30:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Elton Crowder",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/AFXZNX/"
+    }
+   ],
+   "description": "<p>This talk looks at what happens after personal data is exposed in a breach, particularly when the information cannot easily be changed or replaced.</p><p>Passwords and bank cards can be reset or replaced. Other information, such as dates of birth, identity data or biometrics, may remain useful to an attacker for years.</p><p>The talk asks whether breach response is too focused on the lifetime of the incident rather than the lifetime of the compromised data, and whether organisations should retain some responsibility for as long as that data continues to create risk for the people affected.</p><p>It is not intended as a complete regulatory proposal, but as a discussion about how we think about personal-data breaches, remediation and responsibility when the data itself may be effectively permanent.</p>",
+   "details": "<p>I've been thinking for a while about how we treat personal information when it is lost in a data breach.<br>The thing that bothers me is that we tend to think about breaches as incidents. Something happens, it gets investigated, systems are fixed, people are notified and eventually the incident is closed.<br>But the data is still out there.<br>A password can be changed. A card can be replaced. But things like your date of birth, parts of your identity, or biometric information may be useful to somebody for years afterwards.<br>So this talk asks whether breach response should take more account of how long the compromised data remains useful, rather than mainly how long the incident itself lasts.<br>I'm not proposing a complete new regulatory system in 15 minutes. I want to look at the problem from the point of view of the person whose data was lost, and ask whether we stop thinking about the consequences too early.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/PP8MPU/"
+  },
+  {
+   "id": "LEHB7Z",
+   "kind": "rookie",
+   "title": "Config Injection to RCE: Breaking Trust in a Popular Android VPN Client",
+   "start": "2026-12-12T16:15:00+00:00",
+   "end": "2026-12-12T16:30:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Pranav Rajendran",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/JUXT89/"
+    }
+   ],
+   "description": "<p>A mainstream Android VPN client fetches its OpenVPN server config from its own API over TLS and writes it straight to the file OpenVPN actually launches from. The app already has a config sanitizer — it strips dangerous directives like up and script-security from user-imported files — but on the API-provisioned path, that sanitizer's output gets computed and then thrown away. I'll walk through how I found this: a dead-end MITM attempt that revealed the app's native network stack ignores Android's system proxy entirely, a network-layer redirect that got real interception working, a call-by-call check for certificate pinning (there wasn't any), and a live, production-verified proof that this reaches full command execution inside the app's sandbox on connect. Reported through the vendor's disclosure programme; CVSS 9.8. First conference talk.</p>",
+   "details": "<p>This is a technical walkthrough of a single vulnerability, start to finish, not a survey talk. I'll cover: why a proxy being \"set\" doesn't mean an app's traffic goes through it (native code can, and often does, ignore Android's system proxy — this one does); how to check for certificate pinning by logging every TLS configuration call an app makes instead of testing for one expected flag; where the actual bug lives in the codebase — a sanitizer that runs but whose output is discarded on one code path while being enforced on another; and how the resulting OpenVPN config injection was turned into confirmed command execution and verified live against the production app, not a test build. I'll also cover the vendor conversation: an initial technical challenge to the finding, what it took to answer it with evidence, and where the report stands now. Aimed at anyone doing mobile appsec or bug bounty work — the individual steps generalise well past this one app. First-time speaker, Rookie Track.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/LEHB7Z/"
+  },
+  {
+   "id": "RZNBFG",
+   "kind": "talk",
+   "title": "What Volunteering 400+ Hours Taught Me About The State Of Cyber Illiteracy",
+   "start": "2026-12-12T16:40:00+00:00",
+   "end": "2026-12-12T17:25:00+00:00",
+   "room": "Clappy Monkey Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Aura B",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/E7A9U8/"
+    }
+   ],
+   "description": "<p>It's time to pull back the curtain on the reality of cyber illiteracy among the general public. For too long, many of us working in cyber security have operated within our own bubble, assuming people have a basic understanding of the digital world. The reality is very different. After more than 400 hours volunteering with adults and young people, I've seen first-hand just how significant the gap in cyber awareness really is. The situation is worse than many of us realise but it's far from hopeless. In this talk, I'll share the lessons I've learned from those experiences, explain why cyber literacy has become such a critical challenge and some practical steps we can take to make digital safety more accessible to everyone.</p>",
+   "details": "<p><strong>This session is a reality check for anyone working in cyber security.</strong> Learn about:</p><ul><li>Why many people can confidently use technology while lacking basic security understanding</li><li>The observations that changed my view of public cyber awareness</li><li>The assumptions security professionals often make about users, and where they break down</li><li>The recurring mistakes seen across different age groups and levels of technical confidence</li><li>Why cyber illiteracy is becoming a growing risk</li><li>What effective cyber education looks like when you remove jargon and fear</li><li>Practical ways the security community can make digital safety easier to understand and act on</li></ul>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/RZNBFG/"
+  },
+  {
+   "id": "TXRBJ9",
+   "kind": "talk",
+   "title": "Ignore All Previous Instructions and Land: Prompt-Injecting Physical AI",
+   "start": "2026-12-12T16:40:00+00:00",
+   "end": "2026-12-12T17:25:00+00:00",
+   "room": "FVT Track",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Shahtaj Khalid",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/T7377A/"
+    },
+    {
+     "name": "Max Corbridge",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/JT9B99/"
+    }
+   ],
+   "description": "<p>Drones, robots and other physical systems are increasingly driven by AI, often using vision-language models (VLMs) to interpret their surroundings and decide what to do. Like any language model, VLMs are vulnerable to prompt injection. On a robot with a camera, the payload can be as simple as a sign in its field of view. We built a proof of concept against simulated autonomous drones whose missions are planned by vision models. Using crafted signs placed in the camera's view, we redirected the drone, made it act against its mission and even got it to decide to cut its own motors. In early testing, roughly half of our sign attacks succeeded through the camera, and a system prompt written to resist them made almost no difference. We'll demonstrate the attacks in a live simulation and discuss what they mean for securing physical AI.</p>",
+   "details": "<p>Our first proof of concept is an autonomous search-and-rescue drone. A vision model looks through its camera and decides what the drone does next. Nothing in the attack is specific to search and rescue. It applies to any drone or robot that makes decisions using a model that reads its surroundings, whether that is a VLM choosing the next step or a vision-language-action model (VLA) flying it directly.</p><p>We'll cover:</p><ul><li>Where the AI model sits in a drone's software stack, and what it actually controls</li><li>How we found working payloads through fuzzing and manual experimentation, and turned them into signs in the drone's view</li><li>Three scenarios where the mission goes wrong, including one where a sign takes control of the drone</li><li>Why hardening the system prompt doesn't solve the problem, and what a more effective defence looks like</li><li>The risks and operational implications as models move from planning missions to flying the drone directly</li></ul><p>Our key message: once a model that can be prompt-injected is allowed to move something in the real world, anything its camera can see becomes an input an attacker can control.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/TXRBJ9/"
+  },
+  {
+   "id": "VSFNG9",
+   "kind": "rookie",
+   "title": "Navigating the Noise: The Art of Not Patching Everything",
+   "start": "2026-12-12T16:40:00+00:00",
+   "end": "2026-12-12T16:55:00+00:00",
+   "room": "Rookie Track 1",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Abhilash Hota",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/78U8QD/"
+    }
+   ],
+   "description": "<p>More vulnerabilities need assessing than there is time to assess and remediate. We can expect around 66,000 CVEs in 2026, according to FIRST, partly because of AI-assisted discovery like Anthropic's Project Glasswing. However, the number of exploited vulnerabilities remains low: just 0.24% of H1 2026 CVEs have reached CISA KEV, and all other estimates are 1-2% for total exploitation. CVSS doesn't account for exploitation activity, and exploit-vulnerability databases lag and are incomplete.</p><p>Here, we describe an approach based mainly on publicly available data to estimate which vulnerabilities are exploitable and should be patched. The relevance of old vulnerabilities can increase with exploit activity; being old does not mean vulnerabilities are irrelevant.</p>",
+   "details": "<p>Resource allocation decisions require security teams to prioritize vulnerabilities, but current frameworks often lack clear guidelines. A vulnerability's CVSS score does not necessarily mean it is likely to be used in attacks, or even exploited in any way. Lists of KEV vulnerabilities can come too late - the median time from publication to KEV listing is 57 days. Their coverage is also often limited by visibility and organizational priorities. Combined scores do not always reveal the reason behind the recommendation.</p><p>2026 adds an extra dimension to this challenge. Artificial Intelligence-driven discovery, such as Claude Mythos under Project Glasswing, increased the volume of CVEs far above forecasted levels. Still, the ratio of CVEs requiring immediate attention stayed relatively constant. Exploitation activity data shows AI-driven discoveries are exploited as often as other vulnerabilities at about a 1-2% rate. More discoveries mean more noise. But the added risk seems to come from the extra load of parsing this noise, rather than the vulnerabilities themselves.</p><p>We introduce an approach to vulnerability prioritization that considers public information about technical impact and real-world exploitation. Every method should result in practical recommendations for deploying resources. The aim is to show teams what to fix and why.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/VSFNG9/"
+  },
+  {
+   "id": "W88YC3",
+   "kind": "rookie",
+   "title": "How do senior cyber leaders navigate ambiguity to experience role effectiveness",
+   "start": "2026-12-12T16:40:00+00:00",
+   "end": "2026-12-12T16:55:00+00:00",
+   "room": "Rookie Track 2",
+   "tracks": [
+    "Rookies"
+   ],
+   "speakers": [
+    {
+     "name": "Dimitri Chaintinis",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/3MNRFM/"
+    }
+   ],
+   "description": "<p>How does a senior cyber leader know they are any good at the job? I asked eight for my MBA dissertation and their answers were not simple.</p><p>Signals, inferred effectiveness, role clarity that is given or lost. This is a practitioner's account of what those conversations revealed and how visible success can overstate the security underneath.</p>",
+   "details": "<p>15-min talk from my MBA dissertation research. Anonymised, with findings at pattern level.</p><p>First, the job as they describe it. Clarity about the role, authority, translation of security, inside systems the leader did not fully control. Then, how they judged their effectiveness, and what is the cost. Responsibility concentrated personal cost on the leader, in ways that no reporting line shows.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/W88YC3/"
+  },
+  {
+   "id": "RLQR3A",
+   "kind": "talk",
+   "title": "Pwned as intended: weaponizing documentation at scale",
+   "start": "2026-12-12T16:40:00+00:00",
+   "end": "2026-12-12T17:25:00+00:00",
+   "room": "Track 3",
+   "tracks": [
+    "Main talk track"
+   ],
+   "speakers": [
+    {
+     "name": "Zak Fedotkin",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/XZ7TB8/"
+    }
+   ],
+   "description": "<p>We've all heard of well-known misconfigurations causing breaches - but what about those nobody even realised are dangerous? Websites are now built from dozens of infrastructure components, each accompanied by copious vendor guidance. Each system may be secure in isolation but vulnerable when deployed, and vendors 'patch' vulnerabilities by adding notes to docs that nobody actually reads - their way of saying it's your problem now.</p><p>In this session, I'll share novel techniques backed up by real-world case studies with impacts including arbitrary read/write access to cloud storage, disclosure of sensitive secrets including encryption keys, widespread XSS, cache-poisoning, and severe single-request DoS attacks.</p><p>You don't need a bug to compromise that system - you just need to understand it.</p>",
+   "details": "<p>Modern web applications rely on countless third-party components and services, each with extensive documentation, complex configuration options, and default behaviours. While traditional security tools focus on source code analysis and application behaviour, technical documentation remains a largely unexplored attack surface. This research addresses that gap by introducing an AI-assisted methodology for systematically identifying risky behaviours, security misconfigurations, and exploitable vulnerabilities.</p><p>I will release an open-source framework that automates the process end to end: proposing candidate input parameters, confirming which the live target actually processes through deterministic checks, and escalating each confirmed behaviour into a real finding.</p>",
+   "url": "https://pretalx.com/bsides-london-2026/talk/RLQR3A/"
+  },
+  {
+   "id": "DEQLBU",
+   "kind": "talk",
+   "title": "Closing Talk, Raffle and Prizes",
+   "start": "2026-12-12T17:30:00+00:00",
+   "end": "2026-12-12T17:50:00+00:00",
+   "room": "FVT Track",
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "BSides London Crew",
+     "url": "https://pretalx.com/bsides-london-2026/speaker/MHGTZK/"
+    }
+   ],
+   "description": "",
+   "details": "",
+   "url": "https://pretalx.com/bsides-london-2026/talk/DEQLBU/"
+  }
+ ]
+}
