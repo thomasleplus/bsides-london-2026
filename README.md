@@ -6,7 +6,7 @@
 > **Use at your own risk.** This app was coded with AI. It comes with no guarantee of any kind: it may not work, the
 > schedule may be inaccurate or incomplete, and your picks and notes may be lost. Always check the official schedule.
 
-Personal, offline-capable planner for [BSides London 2026](https://bsides.london/) (Saturday 12 December 2026,
+Personal, offline-capable planner for [BSides London 2026](https://bsides.london/2026) (Saturday 12 December 2026,
 Novotel London West, Hammersmith).
 
 **Open the app: <https://thomasleplus.github.io/bsides-london-2026/>**
@@ -60,7 +60,7 @@ is missing there.
 
 The floor plans are pages 2 to 5 of the official map, <https://bsides.london/s/Map.pdf>, exported at 1800 px wide as
 WebP (the Content Security Policy does not allow embedding PDFs). Keep the `data/floor-<id>.webp` names in step with
-the floor ids in `build_data.py`.
+the floor IDs in `build_data.py`.
 
 Add `?now=2026-12-12T11:30` to the URL to freeze the clock (London time) and check the Now / Next banner.
 
