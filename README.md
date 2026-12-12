@@ -90,7 +90,6 @@ update `FILES` in `sw.js` and bump `CACHE`.
 - Committing `.github/dependabot.yml` starts a Dependabot check, which opens one `all-actions` PR for every outdated
   action (at least 7 days old). Read the release notes of major bumps. `automerge.yml` approves grouped PRs and turns
   on auto-merge, so review them before the checks pass.
-- To update the actions before pushing instead: `pinact run --update --min-age 7`.
 - For a read-only report of outdated dependencies: `npx renovate --platform=local`.
 - For known CVEs in the pinned actions: `zizmor .github/workflows` with a GitHub token (`GH_TOKEN`), which turns on
   its `known-vulnerable-actions` audit.
