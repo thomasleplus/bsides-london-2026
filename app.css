@@ -511,11 +511,6 @@ textarea {
   padding: 0.45rem 0.6rem;
 }
 
-.btn:disabled {
-  cursor: default;
-  opacity: 0.55;
-}
-
 .panel h3 {
   font-size: 0.95rem;
   margin: 0.9rem 0 0.3rem;
@@ -537,6 +532,11 @@ textarea {
 
 .btn.danger {
   color: var(--warn);
+}
+
+.btn:disabled {
+  cursor: default;
+  opacity: 0.55;
 }
 
 .hint {
