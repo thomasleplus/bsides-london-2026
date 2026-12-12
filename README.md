@@ -12,7 +12,7 @@ Novotel London West, Hammersmith).
 **Open the app: <https://thomasleplus.github.io/bsides-london-2026/>**
 
 - Day timeline grouped by time slot, with Must / Maybe / Skip picks and private notes
-- "My picks" view with gaps and overlapping Musts flagged, plus a Now / Next banner
+- "My picks" view, all or only Musts or Maybes, with gaps and overlapping Musts flagged, plus a Now / Next banner
 - Search and track filter (main talks, Rookie track, workshops)
 - All-day villages listed in their own view, out of the timeline
 - Venue floor plans with what is on now and next in each room, and your picks there

@@ -3,6 +3,7 @@
 
 import { buildIcs } from "./ics.js";
 import {
+  agenda,
   conflicts,
   dayKey,
   dayLabel,
@@ -49,6 +50,7 @@ const filters = {
   friend: "", // "" for everyone, "*" for any friend, or a friend's share ID
   hideSkipped: false,
 };
+let mineFilter = ""; // My picks: "" for Musts and Maybes, or "must" or "maybe" only
 
 let sessions = [];
 let floors = [];
@@ -330,6 +332,7 @@ function refreshPicks() {
   for (const card of main.querySelectorAll(".card")) paintCard(card, clash);
   applyFilters();
   paintSlots();
+  paintMineFilter();
   updateBanner();
 }
 
@@ -471,19 +474,42 @@ function slotItem(startMs, list, id) {
 }
 
 function renderMine() {
-  const mine = picked(sessions, state.picks);
-  const mineTimed = mine.filter(isTimed);
+  const all = picked(sessions, state.picks);
+  // With a filter, the other kind of pick counts as no pick, gaps included.
+  const picks = mineFilter
+    ? Object.fromEntries(
+        Object.entries(state.picks).filter(([, p]) => p === mineFilter),
+      )
+    : state.picks;
+  const mine = picked(sessions, picks);
+  const filterBar = h(
+    "div",
+    { class: "segmented", role: "group", "aria-label": "Show" },
+    ["", "must", "maybe"].map((value) => {
+      const b = button("", () => {
+        mineFilter = value;
+        renderMine();
+      });
+      b.dataset.show = value;
+      b.setAttribute("aria-pressed", String(value === mineFilter));
+      return b;
+    }),
+  );
   const sections = dayKeys.map((day) => {
     const timeline = h("ol", { class: "timeline" });
-    for (const { startMs, sessions: list } of slots(sessions, day)) {
-      const chosen = picked(list, state.picks);
-      if (chosen.length) {
-        timeline.append(slotItem(startMs, chosen));
+    const none = mineFilter
+      ? `no ${PICK_LABELS[mineFilter]}`
+      : "nothing picked";
+    for (const item of agenda(sessions, picks, day)) {
+      if (!item.gap) {
+        timeline.append(slotItem(item.startMs, item.sessions));
         continue;
       }
-      // Start times are staggered, so a slot is only a gap when no pick is still running then.
-      if (mineTimed.some((s) => s.startMs <= startMs && startMs < s.endMs))
-        continue;
+      const { startMs, lastStartMs, options } = item;
+      const when =
+        lastStartMs === startMs
+          ? hhmm(startMs)
+          : `${hhmm(startMs)}–${hhmm(lastStartMs)}`;
       timeline.append(
         h(
           "li",
@@ -491,7 +517,7 @@ function renderMine() {
           h(
             "a",
             { href: `#/day/${day}/${slotCode(startMs)}` },
-            `${hhmm(startMs)} · nothing picked · ${list.length} option${list.length > 1 ? "s" : ""} →`,
+            `${when} · ${none} · ${plural(options, "option")} →`,
           ),
         ),
       );
@@ -507,13 +533,17 @@ function renderMine() {
 
   fill(
     main,
-    mine.length === 0 &&
+    all.length > 0 && filterBar,
+    all.length === 0 &&
       h(
         "p",
         { class: "empty" },
         "Nothing picked yet. Mark sessions Must or Maybe in the day views.",
       ),
-    sections,
+    all.length > 0 &&
+      mine.length === 0 &&
+      h("p", { class: "empty" }, `No ${PICK_LABELS[mineFilter]} picked yet.`),
+    mine.length > 0 && sections,
     allDay.length > 0 &&
       h(
         "section",
@@ -527,7 +557,22 @@ function renderMine() {
       ),
   );
   paintSlots();
+  paintMineFilter();
   window.scrollTo(0, 0);
+}
+
+/** Counts on the My picks filter, kept up to date as picks change in the view. */
+function paintMineFilter() {
+  const count = (p) =>
+    Object.keys(state.picks).filter(
+      (id) => byId.has(id) && state.picks[id] === p,
+    ).length;
+  const counts = { must: count("must"), maybe: count("maybe") };
+  counts[""] = counts.must + counts.maybe;
+  for (const b of main.querySelectorAll(".segmented [data-show]")) {
+    const value = b.dataset.show;
+    b.textContent = `${value ? PICK_LABELS[value] : "All"} (${counts[value]})`;
+  }
 }
 
 function renderAllDay() {
