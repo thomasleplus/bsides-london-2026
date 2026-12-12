@@ -81,8 +81,7 @@ update `FILES` in `sw.js` and bump `CACHE`.
      ghcr.io/super-linter/super-linter:v9.0.0
    ```
 
-2. Disable Actions in the repository settings (Settings, Actions, General).
-3. Archive the repository (Settings, General, Danger Zone).
+2. Archive the repository (Settings, General, Danger Zone).
 
 ## Starting a new conference from this repository
 
